@@ -31,7 +31,7 @@
   }
 
   p img {
-    float: left;
+    float: right;
     margin-right: 28px;
     max-width: 45%;
 
@@ -57,8 +57,7 @@
   p {
     // clearfix
     overflow: auto;
-    text-align: justify;
-    text-justify: auto;
+    text-align: left;
   }
 
   p,li {
