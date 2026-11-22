@@ -2,7 +2,7 @@
 layout: paper
 title: "A quantitative imaging framework for lithium morphology: Linking deposition uniformity to cycle stability in lithium metal batteries"
 subtitle: "Nicolas, J. R., Hui, Z., Miao, Q., Lin, H., Davidson, M. R., & Liu, P. <i>Proceedings of the National Academy of Sciences</i>"
-tags: [papers, renewable_energy_planning, journal_article, featured, home]
+tags: [papers, clean_energy_trade, journal_article, featured, home]
 image: /img/pnas.2502518122fig01.jpg
 
 ---
