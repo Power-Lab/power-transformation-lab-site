@@ -1,0 +1,20 @@
+<section class="research-post-list">
+    <h4>Featured Posts</h4>
+    
+    <ul>
+        {% for post in include.posts %}
+        <li>
+            <a href="{{ post.url | relative_url }}">
+                <h5>{{ post.title }} 
+                    (<time datetime="{{ post.date | date_to_xmlschema }}">
+                    {{ post.date | date: "%Y" }}
+                    </time>)
+                </h5>
+            </a>
+            {% if post.subtitle %}
+            <h6 class="research-post-subtitle">{{ post.subtitle }}</h6>
+            {% endif %}
+        </li>
+        {% endfor %}
+    </ul>
+</section>
