@@ -15,8 +15,14 @@ show_title: false
 <div class="layout--research">
 <div class="grid grid--p-3">
   <div class="cell cell--12 cell--lg-8" id="lab-focus">
-    <p>The Power Lab focuses on renewable energy resource planning, affordable and reliable low-carbon power markets, and the political economy of industrial policy and low-carbon transitions in firms.</p>
-    {%- include triple_link_box.html -%}
+    <p>The Power Lab focuses on renewable energy resource planning, global trade and investment in clean energy supply chains, affordable and reliable low-carbon power markets, and the political economy of the low-carbon transition.</p>
+    {%- include triple_link_box.html
+      box1 = "Projects"
+      box2 = "Publications"
+      box3 = "Models and Data"
+      link2 = "publications.html"
+      link3 = "models_and_data.html"
+    %}
     {{ content }}
   </div>
   <div class="cell cell--12 cell--lg-4 sticky-sidebar">
@@ -39,7 +45,3 @@ show_title: false
     </div>
   </div>
 </div>
-
-<script>
-  {%- include scripts/research.js -%}
-</script>
