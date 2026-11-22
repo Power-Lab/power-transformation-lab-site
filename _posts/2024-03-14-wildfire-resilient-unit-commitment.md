@@ -2,7 +2,7 @@
 layout: paper
 title: "Wildfire Resilient Unit Commitment under Uncertain Demand"
 subtitle: "Greenough, R., Murakami, K., Davidson, M., Kleissl, J., & A. Khurram. <i>arXiv reprint, under review</i>."
-tags: [papers, power_markets, working_and_reports]
+tags: [papers, renewable_energy_planning, working_and_reports]
 
 ---
 

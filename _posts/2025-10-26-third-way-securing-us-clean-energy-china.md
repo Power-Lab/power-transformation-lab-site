@@ -2,7 +2,7 @@
 layout: paper
 title: "Securing US-China Engagements on Clean Energy Technology"
 subtitle: "Davidson, M. & DiLorenzo, A. <i>Third Way</i>"
-tags: [papers, political_economy, working_and_reports, featured, home]
+tags: [papers, clean_energy_trade, working_and_reports, featured, home]
 image: /img/solar_sm.jpg
 
 ---

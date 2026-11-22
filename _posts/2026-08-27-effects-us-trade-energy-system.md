@@ -2,7 +2,7 @@
 layout: paper
 title: "Effects of escalating trade barriers on the U.S. energy system"
 subtitle: "Davidson, M. R. <i>Environmental Research Letters</i> (2026)"
-tags: [home, featured, papers, political_economy, journal_article]
+tags: [home, featured, papers, clean_energy_trade, journal_article]
 image: /img/port.jpg
 ---
 

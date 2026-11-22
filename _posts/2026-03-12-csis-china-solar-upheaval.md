@@ -2,7 +2,7 @@
 layout: paper
 title: "China’s Solar Industry Is in Upheaval—The Effects Will Be Global"
 subtitle: "Davidson, M. & Qian, S. <i>CSIS</i>"
-tags: [papers, political_economy, working_and_reports, featured, home]
+tags: [papers, clean_energy_trade, working_and_reports, featured, home]
 image: https://csis-website-prod.s3.amazonaws.com/s3fs-public/styles/990x430/s3/2026-03/GettyImages-2194966973_cropped.jpg
 
 ---

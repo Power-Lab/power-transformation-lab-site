@@ -2,7 +2,7 @@
 layout: paper
 title: "Coordinating power sector climate transitions under policy uncertainty"
 subtitle: "Kucuksayacigil, F., Zhang, Z., & Davidson, M. R. <i>Nature Communications</i>"
-tags: [papers, renewable_energy_planning, political_economy, journal_article, featured, home]
+tags: [papers, power_markets, journal_article, featured, home]
 image: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-025-59126-1/MediaObjects/41467_2025_59126_Fig1_HTML.png
 
 ---
