@@ -74,6 +74,7 @@ paths:
   research: "/research.html"
   publications: "/publications.html"
   models_and_data: "/models_and_data.html"
+  projects: "/projects.html"
 
   news: "/news.html"
   in_the_media: "/in_the_media.html"
