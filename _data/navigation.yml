@@ -8,11 +8,12 @@ header:
     url: /research.html
 
     subheadings:
+      - title: Projects
+        url: /projects.html
       - title: Publications
         url: /publications.html
       - title: Models and Data
         url: /models_and_data.html
-
   - titles:
       en: NEWS
     url: /news.html

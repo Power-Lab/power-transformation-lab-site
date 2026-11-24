@@ -1,0 +1,101 @@
+renewable_energy:
+  title: "Renewable Energy Planning"
+  projects:
+    - title: "High-Granularity Renewable Energy Planning"
+      summary: "Building power systems planning models with high spatial and temporal resolution considering resource quality, land use, and supporting infrastructure."
+      image: "https://ars.els-cdn.com/content/image/1-s2.0-S2666792425000320-gr2.jpg"
+      image_credit: "Fig. 2, Reaching carbon neutrality in China (CC BY)"
+      related:
+        - title: "Reaching carbon neutrality in China: Temporal and subnational limitations of renewable energy scale-up"
+          post: "2025-10-17-carbon-neutrality-pathways-china"
+
+    - title: "Resource Adequacy Assessments for Rapidly Growing Systems"
+      summary: "Developing open datasets and models for power systems operations to assess medium-term resource adequacy risks in the context of low-carbon energy development and continued fossil build-out."
+      image: /img/ne_wind_farm.jpg
+      related:
+        - title: "Resource adequacy under institutional constraints and the low-carbon energy transition in China"
+          post: "2026-03-06-resource-adequacy-institutional-constraints-china"
+
+    - title: "Green Electricity for Industry"
+      summary: "Modeling cost-effective pathways to decarbonize industry considering captive power and low-carbon grid connection options."
+      image: /img/industrial_park.jpg 
+      image_credit: "Figure 3.3, Indonesia industry captive generation report (CC BY)"
+      related:
+        - title: "Advancing Low-Carbon Industry Transition: Decarbonizing Industrial Captive Generation in Indonesia"
+          post: "2025-09-30-indonesia-industry-captive-generation"
+
+clean_energy_trade:
+  title: "Clean Energy Trade"
+  projects:
+    - title: "Accelerating Asia's Decarbonization Through Trade and Investment Policies"
+      summary: "Assessing how Asia-Pacific economies deploy clean energy, trade low-carbon technologies, and attract cleantech manufacturing investment, and supporting Southeast and South Asian countries in balancing their trade and investment agendas with decarbonization goals."
+      image: "https://asia-transitions.org/wp-content/uploads/2026/10/Low-carbon-technology-trade-by-country-and-sector-2002-2025.png" 
+      related:
+        - title: "Asia-Pacific's Green Economic Transitions at the Intersection of Cleantech Trade, Investment and Utilization 2015-2026"
+          url: "https://asia-transitions.org/asia-pacifics-green-economic-transitions-at-the-intersection-of-cleantech-trade-investment-and-utilization-2015-2026/" 
+
+    - title: "Made in America: U.S. Clean Energy Manufacturing"
+      summary: "Assessing the opportunities for manufacturing in energy and automotive sectors in the U.S. through historical and forward-looking modeling."
+      image: /img/made-in-america.png 
+      related: 
+        - title: "Made in America"
+          url: "https://madeinamerica.netlify.app/"
+    - title: "Securing Clean Energy Supply Chains: Risks and Opportunities"
+      summary: "Building models and policy case studies for the evaluation of risks in supply chains, including trade and investment relations with China."
+      image: /img/port.jpg 
+      image_credit: "Figure 1, Effects of escalating trade barriers on the U.S. energy system (CC BY)"
+      related:
+        - title: "Effects of escalating trade barriers on the U.S. energy system"
+          post: "2026-08-27-effects-us-trade-energy-system"
+        - title: "Securing US-China Engagements on Clean Energy Technology"
+          post: "2025-10-26-third-way-securing-us-clean-energy-china"
+
+    - title: "Electrotech India: Clean Energy Supply Chains and Markets"
+      summary: "Examining India's clean energy supply chains across its trading relationships and industry capabilities, and assessing trade and industrial policy effectiveness."
+      image: /img/solar_sm.jpg 
+      related:
+        - title: "India-China Clean Energy Trade White Paper"
+          post: "2025-08-12-india-china-clean-energy-trade-white-paper"
+
+power_markets:
+  title: "Power Markets"
+  projects:
+    - title: "Electricity Market Tracker (China)"
+      summary: "Building an open data and model platform that tracks China's electricity market reforms and policies, and using it to analyze market design questions such as capacity payments for coal-fired power plants."
+      image: "https://emtracker.org/wp-content/uploads/2026/01/fig1_simple_source.png" 
+      related:
+        - title: "Capacity Payments for Coal-fired Power Plants in China"
+          url: "https://emtracker.org/research/capacity-payments-for-coal-fired-power-plants-in-china/" 
+
+    - title: "Regional Power Coordination under Policy Uncertainty"
+      summary: "Combining qualitative fieldwork with power systems modeling to explore the potential pathways and implications of enhanced inter-jurisdictional cooperation."
+      image: "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-025-59126-1/MediaObjects/41467_2025_59126_Fig1_HTML.png" 
+      related:
+        - title: "Coordinating power sector climate transitions under policy uncertainty"
+          post: "2025-04-22-coordinating-power-sector-policy-climate"
+
+political_economy:
+  title: "Political Economy"
+  projects:
+    - title: "Incorporating Socio-Political Factors into Energy Systems Models"
+      summary: "Leveraging empirical assessments and case studies to augment power systems models with real-world institutions and socio-political factors affecting planning, siting and operations."
+      image: "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d71f/10895347/e6df11ae2e31/pnas.2215674121fig02.jpg" 
+      image_credit: "Fig. 2, simulating institutions in sustainability modeling (CC BY)"
+      related:
+        - title: "Simulating institutional heterogeneity in sustainability science" 
+
+    - title: "Low-Carbon Transitions in State-Owned Enterprises (SOEs)"
+      summary: "Exploring the roles, challenges and opportunities for state-owned enterprises to accelerate the low-carbon transition."
+      image: /img/2025-workshop-soe-transitions-cover.png 
+      related:
+        - title: "Low-Carbon Transitions in SOEs (21st Century China Center)"
+          url: "https://china.ucsd.edu/policy/soes.html" 
+
+    - title: "U.S.-China Climate and Energy Relations"
+      summary: "Through dialogue and policy briefs, assessing the evolving relationship between the U.S. and China on energy and climate change issues, including trade and investment, security and minerals."
+      image: /img/solar_sm.jpg
+      related:
+        - title: "Key Takeaways from San Diego Workshop on Climate and U.S.-China Relations"
+          post: "2025-10-23-us-china-climate-workshop-key-takeaways"
+        - title: "Future of U.S.-China Energy Relations (21st Century China Center)"
+          url: "https://china.ucsd.edu/policy/analysis.html#future-of-us-china-energy-relations"

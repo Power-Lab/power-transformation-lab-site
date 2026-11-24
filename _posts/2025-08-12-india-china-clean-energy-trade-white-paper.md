@@ -2,7 +2,7 @@
 layout: paper
 title: "India-China Clean Energy Trade White Paper"
 subtitle: "Davidson, M., Fang, Z., Garg, T., Mariano, N., & Tong, L. <i>UCSD 21st Century India Center</i>"
-tags: [papers, political_economy, working_and_reports, featured, home]
+tags: [papers, clean_energy_trade, working_and_reports, featured, home]
 image: /img/solar_sm.jpg
 
 ---
