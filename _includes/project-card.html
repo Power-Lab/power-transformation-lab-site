@@ -1,0 +1,43 @@
+<article class="project-card">
+  {% if include.project.image %}
+  <img
+    class="project-card__image"
+    src="{{ include.project.image | relative_url }}"
+    alt="{{ include.project.title }}"
+    loading="eager"
+    decoding="async"
+  >
+  {% endif %}
+
+  <div class="project-card__content">
+    <h3>{{ include.project.title }}</h3>
+    <p>{{ include.project.summary }}</p>
+    </div>
+
+    {% if include.project.related %}
+        <div class="project-card__related-block">
+            <h4> Related Work </h4>
+            <ul class="project-card__related">
+                {% for item in include.project.related %}
+                    {% if item.post %}
+                        {%- assign post_path = "_posts/" | append: item.post | append: ".md" -%}
+                        {%- assign linked_post = site.posts | where: "path", post_path | first -%}
+                        {% if linked_post %}
+                            <li>
+                                <a href="{{ linked_post.url | relative_url}}">
+                                    {{ linked_post.title }}
+                                </a>
+                            </li>
+                        {% endif %}
+                    {% elsif item.url %}
+                        <li>
+                            <a href="{{ item.url }}">
+                                {{ item.title }}
+                            </a>
+                        </li>
+                    {% endif %}
+                {% endfor %}
+            </ul>
+        </div>
+    {% endif %}
+</article>

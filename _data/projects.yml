@@ -82,7 +82,8 @@ political_economy:
       image: "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d71f/10895347/e6df11ae2e31/pnas.2215674121fig02.jpg" 
       image_credit: "Fig. 2, simulating institutions in sustainability modeling (CC BY)"
       related:
-        - title: "Simulating institutional heterogeneity in sustainability science" 
+        - title: "Simulating institutional heterogeneity in sustainability science"
+          post: "2024-02-15-simulating-institutions-sustainability-modeling"
 
     - title: "Low-Carbon Transitions in State-Owned Enterprises (SOEs)"
       summary: "Exploring the roles, challenges and opportunities for state-owned enterprises to accelerate the low-carbon transition."

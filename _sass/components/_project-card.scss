@@ -1,0 +1,73 @@
+.project-card {
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  margin-bottom: 28px;
+  flex-direction: column;
+  border: 1px solid rgba(0,0,0,0.12);
+  background: #fff;
+
+  &__image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+  }
+
+  &__content {
+    flex-direction: column;
+    padding: 16px 18px 20px;
+
+    h3 {
+      font-size: 1.25rem;
+      margin: 0 0 8px;
+    }
+
+    p {
+      margin: 0 0 16px;
+      font-size: 1rem;
+      line-height: 1.7rem;
+      text-align: left;
+    }
+  }
+
+  &__related-block {
+    padding: 0 18px 20px;
+
+    h4 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+    }
+  }
+
+  &__credit {
+    font-size: 0.8rem;
+    line-height: 1.3rem;
+    color: rgba(0,0,0,0.55);
+    margin-top: -8px;
+    margin-bottom: 12px;
+  }
+
+  &__related {
+    list-style: none;
+    margin: auto 0 0;
+    border-top: 1px solid #658129;
+    padding-left: 0px !important;
+
+    li {
+      line-height: 1rem;
+      font-size: 12px;
+
+      a {
+        line-height: inherit;
+      }
+    }
+
+    li + li {
+      margin-top: 4px;
+    }
+  }
+}
