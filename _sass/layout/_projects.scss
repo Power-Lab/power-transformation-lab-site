@@ -1,0 +1,48 @@
+.layout--projects {
+  h1 {
+    font-size: 3rem;
+  }
+
+  p {
+    line-height: 1.7rem;
+    text-align: left;
+  }
+
+  .project-theme {
+    border-top: 4px solid $main-color-3;
+    margin-top: 36px;
+    padding-top: 24px;
+
+    &:first-of-type {
+      border-top: none;
+      margin-top: 0;
+      padding-top: 0;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: map-get($base, font-size-h2-lg);
+    }
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 24px;
+    column-gap: 28px;
+    row-gap: 0px;
+  }
+
+  @include media-breakpoint-down(lg) {
+    .project-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    .project-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+}

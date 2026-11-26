@@ -4,4 +4,14 @@ layout: hero_page
 
 <div class="layout--projects">
     {{ content }}
+    {% for theme in site.data.projects %}
+    <section class="project-theme" id="{{ theme[0] }}">
+        <h2>{{ theme[1].title }}</h2>
+        <div class="project-grid">
+        {% for project in theme[1].projects %}
+            {% include project-card.html project=project %}
+        {% endfor %}
+        </div>
+    </section>
+    {% endfor %}
 </div>
