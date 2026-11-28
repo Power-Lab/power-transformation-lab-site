@@ -1,0 +1,31 @@
+{%- assign m = include.model -%}
+<div class="model-entry">
+  {% unless m.image == blank %}
+  <img class="model-entry__image" src="{{ m.image | relative_url }}" alt="Screenshot of the {{ m.name }} website" loading="lazy" decoding="async">
+  {% endunless %}
+
+  <p class="model-entry__name"><strong>{{ m.name }}</strong></p>
+  <p class="model-entry__description">{{ m.description }}</p>
+
+  {% if m.links %}
+  <ul class="model-entry__links">
+    {% for link in m.links %}
+      {%- assign href = link.url -%}
+      {%- if link.post -%}
+        {%- assign post_path = "_posts/" | append: link.post | append: ".md" -%}
+        {%- assign linked_post = site.posts | where: "path", post_path | first -%}
+        {%- if linked_post -%}
+          {%- assign href = linked_post.url | relative_url -%}
+        {%- else -%}
+          {%- assign href = nil -%}
+        {%- endif -%}
+      {%- endif -%}
+      {% unless href == blank %}
+      <li>
+        <a href="{{ href }}">{{ link.label }}{% if link.icon %} <i class="{{ link.icon }}" aria-hidden="true"></i>{% endif %}</a>
+      </li>
+      {% endunless %}
+    {% endfor %}
+  </ul>
+  {% endif %}
+</div>
