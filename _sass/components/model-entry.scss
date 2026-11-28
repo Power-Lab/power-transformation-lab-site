@@ -1,0 +1,33 @@
+.model-entry {
+  margin-bottom: 28px;
+
+  &__image {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+    margin: 0 0 12px;
+    border: 1px solid rgba(0,0,0,0.12);
+    background: #eef0ea;
+  }
+
+  &__name,
+  &__description {
+    margin: 0 0 6px;
+  }
+
+  &__links {
+    list-style: none;
+    margin: 0;
+    padding: 0 !important;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+  }
+
+  a {
+    font-size: 14px;
+  }
+}
