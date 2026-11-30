@@ -1,8 +1,8 @@
 {% if include.images %}
 {% if include.small_text %}
-<div class="triple-box-container triple-image small-text">
+<div class="triple-box-container triple-image small-text{% unless include.box4 == blank %} has-four{% endunless %}">
 {% else %}
-<div class="triple-box-container triple-image">
+<div class="triple-box-container triple-image{% unless include.box4 == blank %} has-four{% endunless %}">
 {% endif %}
   <a class="box img-bg" href={{ include.link1 }} style="background-image:
     url({{ include.img_1 }});">
@@ -31,9 +31,21 @@
     {% endif %}
     </div>
   </a>
+
+  {% if include.box4 %}
+  <a class="box img-bg" href={{ include.link4 }} style="background-image:
+  url({{ include.img_4 }})">
+    <div class="text-content">
+    <h3>{{ include.box4 }}</h3>
+    {% if include.text4 %}
+    <p class="box-text">{{ include.text4 }}</p>
+    {% endif %}
+    </div>
+  </a>
+  {% endif %}
 </div>
 {% else %}
-<div class="triple-box-container">
+<div class="triple-box-container{% unless include.box4 == blank %} has-four{% endunless %}">
   <a class="box" href={{ include.link1 }}>
     <h3>{{ include.box1 }}</h3>
   </a>
@@ -43,5 +55,11 @@
   <a class="box" href={{ include.link3 }}>
     <h3>{{ include.box3 }}</h3>
   </a>
+
+  {% if include.box4 %}
+  <a class="box" href={{ include.link4 }}>
+    <h3>{{ include.box4 }}</h3>
+  </a>
+  {% endif %}
 </div>
 {% endif %}
