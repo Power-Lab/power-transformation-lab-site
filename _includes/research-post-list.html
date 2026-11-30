@@ -17,4 +17,16 @@
         </li>
         {% endfor %}
     </ul>
+
+    {% if include.projects_link %}
+    <h4><a href="{{ include.projects_link | relative_url}}">Projects in this theme</a></h4>
+    {% endif %}
+
+    {% if include.papers_link %}
+    <h4><a href="{{ include.papers_link | relative_url}}">All papers in these theme</a></h4>
+    {% endif %}
+
+    {% if include.models_link %}
+    <h4><a href="{{ include.models_link | relative_url}}">Models and data</a></h4>
+    {% endif %}
 </section>

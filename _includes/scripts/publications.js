@@ -62,6 +62,13 @@ document.addEventListener("DOMContentLoaded", () => {
       h2.style.display = "block"
     })
   })
+
+  const topic = window.location.hash.slice(1)
+  if (topic) {
+    const button = Array.from(document.querySelectorAll("a.box"))
+      .find(b => b.getAttribute("href") === topic)
+    if (button) button.click()
+  }
 })
 
 
