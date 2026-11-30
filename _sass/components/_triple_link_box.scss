@@ -28,6 +28,18 @@
   .box:last-of-type {
     background-color: $main-color-3;
   }
+
+  &.has-four {
+    grid-template-columns: repeat(4, calc(25% - 12px));
+
+    .box:not(.img-bg):nth-child(3) {
+      background-color: $main-color-3;
+    }
+    .box:not(.img-bg):nth-child(4) {
+      background-color: $main-color-2;
+    }
+  }
+
   .box:hover {
     cursor: pointer;
     color: $text-color-1
@@ -101,6 +113,10 @@
         padding-top: 0;
         padding-left: 24px;
       }
+    }
+
+    &.has-four {
+      grid-template-columns: 100%;
     }
   }
   @include media-breakpoint-down(md) {
