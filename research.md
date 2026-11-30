@@ -19,6 +19,9 @@ Reaching high penetrations (>50%) of intermittent renewable energy requires care
 
 {% include research-post-list.html
     posts=renewable_posts
+    projects_link="/projects.html#renewable_energy_planning"
+    papers_link="/publications.html#renewable_energy_planning"
+    models_link="/models_and_data.html#renewable-energy-planning"
 %}
 
 ## Global trade and investment in clean energy supply chains
@@ -35,6 +38,9 @@ Clean energy technologies are produced through global supply chains, and much of
 
 {% include research-post-list.html
     posts=clean_energy_posts
+    projects_link="/projects.html#clean_energy_trade"
+    papers_link="/publications.html#clean_energy_trade"
+    models_link="/models_and_data.html#clean-energy-trade"
 %}
 
 ## Affordable and reliable low-carbon power market models
@@ -51,6 +57,9 @@ Grid integration of renewable energy depends on the structure of operations and 
 
 {% include research-post-list.html
     posts=power_markets_posts
+    projects_link="/projects.html#power_markets"
+    papers_link="/publications.html#power_markets"
+    models_link="/models_and_data.html#power-markets"
 %}
 
 ## Political economy of industrial policy and low-carbon transitions in firms
@@ -67,4 +76,6 @@ Climate goals are increasingly being furthered by a range of policy tools, inclu
 
 {% include research-post-list.html
     posts=political_economy_posts
+    projects_link="/projects.html#political_economy"
+    papers_link="/publications.html#political_economy"
 %}
