@@ -7,6 +7,14 @@
     margin-top: 0;
   }
 
+  // The layout wraps everything in cell--lg-8. Override it so the content
+  // spans the full width now that the sidebar is gone.
+  #lab-focus {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+
   h2 {
     border-top: 4px solid $main-color-3;
     margin-top: 36px;
@@ -30,32 +38,23 @@
     border-bottom: 1px solid #658129;
   }
 
+  // Theme figure: text on the left, figure on the right.
+  // Fixed share of the width with a cap, so a wider page doesn't enlarge it.
   p img {
     float: right;
-    margin-right: 28px;
-    max-width: 45%;
-
-
-    // this style is applied in scripts/research.js because nth-of-type only works on siblings instead of across the whole document
-    &.right-align {
-      float: right;
-      margin-left: 28px;
-      margin-right: 0;
-    }
-
+    width: 40%;
+    max-width: 460px;
+    height: auto;
+    margin: 4px 0 16px 32px;
   }
 
   #lab-focus h2 {
     font-size: map-get($base, font-size-h2-xl);
   }
 
-  #key-questions,#key-questions-1,#key-questions-2 {
-    border-left: 6px solid $main-color-3;
-    padding-left: 12px;
-  }
-
   p {
-    // clearfix
+    // clearfix: the paragraph grows to contain the floated figure,
+    // so the featured posts always start below it
     overflow: auto;
     text-align: left;
   }
@@ -64,8 +63,11 @@
     line-height: 1.7rem;
   }
 
-  .sticky-sidebar {
-    padding-left: 18px;
+  // Featured posts and links: full width, below the text and figure
+  .research-post-list {
+    clear: both;
+    width: 100%;
+    margin-top: 24px;
   }
 
   @include media-breakpoint-down(lg) {
@@ -79,22 +81,20 @@
       }
       p {
         font-size: 1rem;
-        img {
-          margin-bottom: 16px;
-        }
       }
       li {
-      font-size: 1rem;
+        font-size: 1rem;
       }
     }
   }
   @include media-breakpoint-down(md) {
+    // phones: stack the figure above the text
     p img {
+      float: none;
+      display: block;
       width: 100%;
       max-width: none;
-    }
-    .sticky-sidebar {
-      padding-left: 0;
+      margin: 0 0 16px 0;
     }
     #lab-focus {
       h2 {
