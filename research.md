@@ -11,7 +11,7 @@ fallback_color: 536eb1
 Reaching high penetrations (>50%) of intermittent renewable energy requires careful assessment of resource quality, land use, supporting infrastructure, and power system reliability. Our work combines high-resolution weather data and geospatial layers to rank infrastructure siting decisions, and develops novel algorithmic combinations with capacity expansion planning optimizations.
 
 {% assign renewable_posts = site.posts
-  | where_exp: "post", "post.tags contains 'renewable_energy_planning'"
+  | where_exp: "post", "post.tags contains 'renewable_energy_planning' and post.tags contains 'featured'"
   | sort: "date"
   | reverse
   | slice: 0, 3
@@ -24,13 +24,13 @@ Reaching high penetrations (>50%) of intermittent renewable energy requires care
     models_link="/models_and_data.html#renewable-energy-planning"
 %}
 
-## Global trade and investment in clean energy supply chains
+## Global trade and industrial policy in clean energy supply chains
 
 ![Clean Energy Trade Figure](img/research/critical-mineral-demand-figure.jpg)
-Clean energy technologies are produced through global supply chains, and much of their manufacturing is concentrated in a few countries, China in particular. Governments are responding with tariffs, local-content rules, investment screening, and other trade barriers, which aim to build domestic industry and reduce supply risks but can raise costs and slow deployment. Our work uses trade data, supply chain models, and energy system models to measure how trade and investment policies affect the cost and pace of the clean energy transition, with a focus on the United States, China, India, and Southeast Asia.
+Clean energy manufacturing is concentrated in a few countries, China in particular. Governments are responding with industrial policies, trade barriers, and investment screening, which aim to build domestic industry and reduce supply risks but can raise costs and slow deployment. Our work combines trade and investment data, supply chain and cost models, and policy analysis to measure how these policies affect the cost and pace of the clean energy transition.
 
 {% assign clean_energy_posts = site.posts
-  | where_exp: "post", "post.tags contains 'clean_energy_trade'"
+  | where_exp: "post", "post.tags contains 'clean_energy_trade' and post.tags contains 'featured'"
   | sort: "date"
   | reverse
   | slice: 0, 3
@@ -49,7 +49,7 @@ Clean energy technologies are produced through global supply chains, and much of
 Grid integration of renewable energy depends on the structure of operations and markets, which vary in terms of effectiveness in managing variability and uncertainty. Our work examines real-world dispatch and scheduling institutions in both advanced and emerging power markets in order to develop affordable and reliable solutions to low-carbon energy development.
 
 {% assign power_markets_posts = site.posts
-  | where_exp: "post", "post.tags contains 'power_markets'"
+  | where_exp: "post", "post.tags contains 'power_markets' and post.tags contains 'featured'"
   | sort: "date"
   | reverse
   | slice: 0, 3
@@ -62,13 +62,13 @@ Grid integration of renewable energy depends on the structure of operations and 
     models_link="/models_and_data.html#power-markets"
 %}
 
-## Political economy of industrial policy and low-carbon transitions in firms
+## Political economy of the low-carbon transition
 
 ![Political Economy Figure](img/research/sustainability-transition-figure.jpg)
-Climate goals are increasingly being furthered by a range of policy tools, including industrial policy designed to stimulate localization of manufacturing. These policies must balance key trade-offs in maintaining political support while taking advantage of globalization-induced economies of scale. At the center of these efforts is the role of the firm and its decisions to embrace (or not) a low-carbon transition. With state-owned enterprises dominant in many countries’ energy sectors, typical models of firm behavior may be insufficient.
+Sustainable transitions are shaped by political economy features, such as institutions and interest groups, and increasingly geopolitical realities. Our research develops empirical, qualitative and model-based studies to explore the impact of these features on energy system outcomes. Policy-focused engagement seeks to understand the role of state-owned enterprises in the transition and facets of the complex U.S.-China relationship.
 
 {% assign political_economy_posts = site.posts
-  | where_exp: "post", "post.tags contains 'political_economy'"
+  | where_exp: "post", "post.tags contains 'political_economy' and post.tags contains 'featured'"
   | sort: "date"
   | reverse
   | slice: 0, 3
