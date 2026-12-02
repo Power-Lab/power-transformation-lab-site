@@ -7,7 +7,7 @@ fallback_color: 536eb1
 
 ## Renewable energy resource planning
 
-![Renewable Energy Planning Figure](img/research/inter-provincial-transmission-figure.jpg)
+[![Reaching carbon neutrality in China: Temporal and subnational limitations of renewable energy scale-up](img/research/inter-provincial-transmission-figure.jpg)](https://pwrlab.org/2025/10/17/carbon-neutrality-pathways-china.html)
 Reaching high penetrations (>50%) of intermittent renewable energy requires careful assessment of resource quality, land use, supporting infrastructure, and power system reliability. Our work combines high-resolution weather data and geospatial layers to rank infrastructure siting decisions, and develops novel algorithmic combinations with capacity expansion planning optimizations.
 
 {% assign renewable_posts = site.posts
@@ -26,7 +26,7 @@ Reaching high penetrations (>50%) of intermittent renewable energy requires care
 
 ## Global trade and industrial policy in clean energy supply chains
 
-![Clean Energy Trade Figure](img/research/critical-mineral-demand-figure.jpg)
+[![Critical Mineral Bottlenecks Constrain Sub-Technology Choices in Low-Carbon Energy Deployment](img/research/critical-mineral-demand-figure.jpg)](https://pwrlab.org/2025/09/19/critical-mineral-bottlenecks-sub-technology.html)
 Clean energy manufacturing is concentrated in a few countries, China in particular. Governments are responding with industrial policies, trade barriers, and investment screening, which aim to build domestic industry and reduce supply risks but can raise costs and slow deployment. Our work combines trade and investment data, supply chain and cost models, and policy analysis to measure how these policies affect the cost and pace of the clean energy transition.
 
 {% assign clean_energy_posts = site.posts
@@ -45,7 +45,7 @@ Clean energy manufacturing is concentrated in a few countries, China in particul
 
 ## Affordable and reliable low-carbon power market models
 
-![Power Markets Figure](img/research/china-power-market-figure.jpg)
+[![China’s power market reform for a high-renewable future: Key drivers, market design, and prospects](img/research/china-power-market-figure.jpg)](https://pwrlab.org/2026/09/23/china-power-market-reform-high-renewable-future.html)
 Grid integration of renewable energy depends on the structure of operations and markets, which vary in terms of effectiveness in managing variability and uncertainty. Our work examines real-world dispatch and scheduling institutions in both advanced and emerging power markets in order to develop affordable and reliable solutions to low-carbon energy development.
 
 {% assign power_markets_posts = site.posts
@@ -64,7 +64,7 @@ Grid integration of renewable energy depends on the structure of operations and 
 
 ## Political economy of the low-carbon transition
 
-![Political Economy Figure](img/research/sustainability-transition-figure.jpg)
+[![Simulating institutional heterogeneity in sustainability science](img/research/sustainability-transition-figure.jpg)](https://pwrlab.org/2024/02/15/simulating-institutions-sustainability-modeling.html)
 Sustainable transitions are shaped by political economy features, such as institutions and interest groups, and increasingly geopolitical realities. Our research develops empirical, qualitative and model-based studies to explore the impact of these features on energy system outcomes. Policy-focused engagement seeks to understand the role of state-owned enterprises in the transition and facets of the complex U.S.-China relationship.
 
 {% assign political_economy_posts = site.posts
