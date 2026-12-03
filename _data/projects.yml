@@ -3,7 +3,7 @@ renewable_energy_planning:
   projects:
     - title: "High-Granularity Renewable Energy Planning"
       summary: "Building power systems planning models with high spatial and temporal resolution considering resource quality, land use, and supporting infrastructure."
-      image: "https://ars.els-cdn.com/content/image/1-s2.0-S2666792425000320-gr2.jpg"
+      image: /img/projects/renewable_energy_planning/high-granularity-figure.jpg
       image_credit: "Fig. 2, Reaching carbon neutrality in China (CC BY)"
       related:
         - title: "Reaching carbon neutrality in China: Temporal and subnational limitations of renewable energy scale-up"
@@ -29,21 +29,21 @@ clean_energy_trade:
   projects:
     - title: "Accelerating Asia's Decarbonization Through Trade and Investment Policies"
       summary: "Assessing how Asia-Pacific economies deploy clean energy, trade low-carbon technologies, and attract cleantech manufacturing investment, and supporting Southeast and South Asian countries in balancing their trade and investment agendas with decarbonization goals."
-      image: "https://asia-transitions.org/wp-content/uploads/2026/10/Low-carbon-technology-trade-by-country-and-sector-2002-2025.png" 
+      image: /img/projects/clean_energy_trade/asia-decarbonization-figure.png
       related:
         - title: "Asia-Pacific's Green Economic Transitions at the Intersection of Cleantech Trade, Investment and Utilization 2015-2026"
           url: "https://asia-transitions.org/asia-pacifics-green-economic-transitions-at-the-intersection-of-cleantech-trade-investment-and-utilization-2015-2026/" 
 
     - title: "Made in America: U.S. Clean Energy Manufacturing"
       summary: "Assessing the opportunities for manufacturing in energy and automotive sectors in the U.S. through historical and forward-looking modeling."
-      image: /img/made-in-america.png 
+      image: /img/projects/clean_energy_trade/made-in-america.png 
       related: 
         - title: "Made in America"
           url: "https://madeinamerica.netlify.app/"
 
     - title: "Securing Clean Energy Supply Chains: Risks and Opportunities"
       summary: "Building models and policy case studies for the evaluation of risks in supply chains, including trade and investment relations with China."
-      image: https://content.cld.iop.org/journals/1748-9326/21/16/161004/revision3/erlae97f8f1_hr.jpg
+      image: /img/projects/clean_energy_trade/supply-chain-figure.jpg
       image_credit: "Figure 1, Effects of escalating trade barriers on the U.S. energy system (CC BY)"
       related:
         - title: "Effects of escalating trade barriers on the U.S. energy system"
@@ -53,7 +53,7 @@ clean_energy_trade:
 
     - title: "Electrotech India: Clean Energy Supply Chains and Markets"
       summary: "Examining India's clean energy supply chains across its trading relationships and industry capabilities, and assessing trade and industrial policy effectiveness."
-      image: /img/electrotech-india-fig-2.1.png
+      image: /img/projects/clean_energy_trade/electrotech-india-fig-2.1.png
       related:
         - title: "India-China Clean Energy Trade White Paper"
           post: "2025-08-12-india-china-clean-energy-trade-white-paper"
@@ -63,14 +63,14 @@ power_markets:
   projects:
     - title: "Electricity Market Tracker (China)"
       summary: "Building an open data and model platform that tracks China's electricity market reforms and policies, and using it to analyze market design questions such as capacity payments for coal-fired power plants."
-      image: "https://emtracker.org/wp-content/uploads/2026/01/fig1_simple_source.png" 
+      image: /img/projects/power_markets/em-tracker-figure.png
       related:
         - title: "Capacity Payments for Coal-fired Power Plants in China"
           url: "https://emtracker.org/research/capacity-payments-for-coal-fired-power-plants-in-china/" 
 
     - title: "Regional Power Coordination under Policy Uncertainty"
       summary: "Combining qualitative fieldwork with power systems modeling to explore the potential pathways and implications of enhanced inter-jurisdictional cooperation."
-      image: "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-025-59126-1/MediaObjects/41467_2025_59126_Fig1_HTML.png" 
+      image: /img/projects/power_markets/regional-power-coordination-fig.png
       related:
         - title: "Coordinating power sector climate transitions under policy uncertainty"
           post: "2025-04-22-coordinating-power-sector-policy-climate"
@@ -80,7 +80,7 @@ political_economy:
   projects:
     - title: "Incorporating Socio-Political Factors into Energy Systems Models"
       summary: "Leveraging empirical assessments and case studies to augment power systems models with real-world institutions and socio-political factors affecting planning, siting and operations."
-      image: "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d71f/10895347/e6df11ae2e31/pnas.2215674121fig02.jpg" 
+      image: /img/projects/political_economy/socio-political-factors-fig.jpg
       image_credit: "Fig. 2, simulating institutions in sustainability modeling (CC BY)"
       related:
         - title: "Simulating institutional heterogeneity in sustainability science"
