@@ -6,28 +6,36 @@ renewable_energy_planning:
       links:
         - label: "GitHub"
           url: "https://github.com/mrziheng/RESPO"
+          icon: "fab fa-github"
         - label: "Paper"
           url: "https://www.pnas.org/doi/10.1073/pnas.2306517121"
+          icon: "far fa-file-alt"
         - label: "Data"
           url: "https://www.pnas.org/doi/10.1073/pnas.2306517121#data-availability"
+          icon: "fas fa-database"
 
     - name: "Renewable Energy Pathways Model"
       description: "Extends the RESPO model to consider multiple planning years and firm resource retirement. It is co-developed with Tsinghua University, and supports 2030/2035 and decadal modeling."
       links:
         - label: "GitHub"
           url: "https://github.com/Power-Lab/AdvAppliedEnergy_Pathways_2025"
+          icon: "fab fa-github"
         - label: "Paper (Cell Reports Sustainability)"
           post: "2025-06-01-ratcheting-wind-solar-china"
+          icon: "far fa-file-alt"
         - label: "Paper (Advances in Applied Energy)"
           post: "2025-10-17-carbon-neutrality-pathways-china"
+          icon: "far fa-file-alt"
 
     - name: "Indonesia island and industrial park model"
       description: "Optimizes capacity planning and operations in major Indonesian island grids. It also optimizes emissions reductions in captive power facilities, considering plant-level options such as captive renewable energy and grid upgrades."
       links:
         - label: "GitHub"
           url: "https://github.com/Power-Lab/captive-indonesia-2025"
+          icon: "fab fa-github"
         - label: "Paper"
           post: "2025-09-30-indonesia-industry-captive-generation"
+          icon: "far fa-file-alt"
         # TODO: add the Indonesia Captive Power website once its public link is final
 
     - name: "Western U.S. capacity expansion model"
@@ -35,28 +43,25 @@ renewable_energy_planning:
       links:
         - label: "Data"
           url: "https://zenodo.org/records/14783689"
+          icon: "fas fa-database"
         - label: "Paper"
           post: "2025-04-22-coordinating-power-sector-policy-climate"
+          icon: "far fa-file-alt"
+
 
     - name: "Vietnam power capacity expansion model"
       description: "A capacity expansion model that considers six zones based on the revised PDP-8 (2025). A policy brief presents initial modeling results to 2035. The model is being prepared for full release."
       links:
         - label: "Policy brief"
           url: "https://drive.google.com/file/d/1IJeenNwuhSGLyOuSck65YCpzck9NBrho/view"
+          icon: "fas fa-landmark"
 
     - name: "Geodata"
       description: "A library of geospatial data collection and pre-analysis tools tailored to renewable energy resource assessments. It is optimized for use with ERA5 and MERRA2 weather data."
       links:
         - label: "GitHub"
           url: "https://github.com/GeodataTools/geodata"
-
-    - name: "OREO"
-      description: "An open dataset and collection of scripts for modeling China's power sector. It is the launched version of the China Open Power Dataset." # TODO: expand with coverage and formats
-      image: /img/oreo-screenshot.png
-      links:
-        - label: "Website"
-          url: "https://oreo-data.org"
-          icon: "fas fa-database"
+          icon: "fab fa-github"
 
 clean_energy_trade:
   title: "Clean Energy Trade"
@@ -66,28 +71,34 @@ clean_energy_trade:
       links:
         - label: "GitHub"
           url: "https://github.com/GeodataTools/geodata"
+          icon: "fab fa-github"
+        - label: "Paper"
+          post: "2022-10-26-quantifying-cost-global-solar-supply-chains"
+          icon: "far fa-file-alt"
 
 power_markets:
   title: "Power Markets"
   entries:
     - name: "Electricity Market Tracker (EMT) 中国新型电力市场研究库"
       description: "A bilingual open data and model platform that supports in-depth research on China's electricity market and policies, in collaboration with the Regulatory Assistance Project and university partners. It uses regional unit commitment and economic dispatch (UCED) models to track and analyze the power sector reforms."
-      image: /img/emt-screenshot.png
       links:
         - label: "Website"
           url: "https://emtracker.org/"
+          icon: "fas fa-globe"
 
 general_resources:
   title: "General Resources"
   entries:
     - name: "Power Systems Optimization Course"
-      description: "Course materials introducing the theory and mathematics of constrained optimization in power systems. They develop canonical problems including economic dispatch, unit commitment, optimal network power flow, and capacity planning, and are co-developed with Princeton University."
+      description: "Course materials introducing the theory and mathematics of constrained optimization in power systems. They develop canonical problems including economic dispatch, unit commitment, optimal network power flow, and capacity planning, and are co-developed with Jesse Jenkins of Princeton University."
       links:
         - label: "GitHub"
           url: "https://github.com/Power-Systems-Optimization-Course/power-systems-optimization"
+          icon: "fab fa-github"
 
     - name: "Power Lab GitHub repositories"
       description: "The lab's public code repositories." # TODO: expand to two or three sentences
       links:
         - label: "GitHub"
           url: "https://github.com/Power-Lab/"
+          icon: "fab fa-github"
