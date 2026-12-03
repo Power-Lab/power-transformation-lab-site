@@ -1,5 +1,5 @@
 renewable_energy_planning:
-  title: "Renewable Energy Planning"
+  title: "Renewable energy planning"
   projects:
     - title: "High-Granularity Renewable Energy Planning"
       summary: "Building power systems planning models with high spatial and temporal resolution considering resource quality, land use, and supporting infrastructure."
@@ -25,7 +25,7 @@ renewable_energy_planning:
           post: "2025-09-30-indonesia-industry-captive-generation"
 
 clean_energy_trade:
-  title: "Clean Energy Trade"
+  title: "Clean energy trade"
   projects:
     - title: "Accelerating Asia's Decarbonization Through Trade and Investment Policies"
       summary: "Assessing how Asia-Pacific economies deploy clean energy, trade low-carbon technologies, and attract cleantech manufacturing investment, and supporting Southeast and South Asian countries in balancing their trade and investment agendas with decarbonization goals."
@@ -59,7 +59,7 @@ clean_energy_trade:
           post: "2025-08-12-india-china-clean-energy-trade-white-paper"
 
 power_markets:
-  title: "Power Markets"
+  title: "Power markets"
   projects:
     - title: "Electricity Market Tracker (China)"
       summary: "Building an open data and model platform that tracks China's electricity market reforms and policies, and using it to analyze market design questions such as capacity payments for coal-fired power plants."
@@ -76,7 +76,7 @@ power_markets:
           post: "2025-04-22-coordinating-power-sector-policy-climate"
 
 political_economy:
-  title: "Political Economy"
+  title: "Political economy"
   projects:
     - title: "Incorporating Socio-Political Factors into Energy Systems Models"
       summary: "Leveraging empirical assessments and case studies to augment power systems models with real-world institutions and socio-political factors affecting planning, siting and operations."
