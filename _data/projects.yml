@@ -32,7 +32,7 @@ clean_energy_trade:
       image: /img/projects/clean_energy_trade/asia-decarbonization-figure.png
       related:
         - title: "Asia-Pacific's Green Economic Transitions at the Intersection of Cleantech Trade, Investment and Utilization 2015-2026"
-          url: "https://asia-transitions.org/asia-pacifics-green-economic-transitions-at-the-intersection-of-cleantech-trade-investment-and-utilization-2015-2026/" 
+          post: "2026-10-26-asia-pacific-green-economic-transitions"
 
     - title: "Made in America: U.S. Clean Energy Manufacturing"
       summary: "Assessing the opportunities for manufacturing in energy and automotive sectors in the U.S. through historical and forward-looking modeling."
