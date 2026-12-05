@@ -1,7 +1,7 @@
 ---
 layout: paper
 title: "Asia-Pacific's Green Economic Transitions at the Intersection of Cleantech Trade, Investment and Utilization 2015–2026"
-subtitle: "Nedopil, C., Davidson, M., O'Neill, J., Perez-Corsini, A., Qian, S., & Niu, T. <i>Asia-Pacific Industry Transitions</i>."
+subtitle: "Nedopil, C., Davidson, M., O'Neill, J., Perez-Corsini, A., Qian, Y. & Niu, T. <i>The University of Queensland (UQ), University of California San Diego (UCSD)</i>."
 tags: [papers, clean_energy_trade, working_and_reports, featured, home]
 image: /img/projects/clean_energy_trade/asia-decarbonization-figure.png
 ---
@@ -19,4 +19,4 @@ Deployment, manufacturing and trade should be treated as complementary but disti
 
 Recommended citation:
 
-Nedopil, C., **Davidson, M.**, **O'Neill, J.**, **Perez-Corsini, A.**, **Qian, S.**, & Niu, T. (2026). *Asia-Pacific's green economic transitions at the intersection of cleantech trade, investment and utilization 2015–2026*. Asia-Pacific Industry Transitions. Available at: https://asia-transitions.org/asia-pacifics-green-economic-transitions-at-the-intersection-of-cleantech-trade-investment-and-utilization-2015-2026/.
+Nedopil, C., **Davidson, M.**, **O'Neill, J.**, **Perez-Corsini, A.**, **Qian, Y.** & Niu, T. (2026). *Asia-Pacific's Green Economic Transitions at the Intersection of Cleantech Trade, Investment and Utilization 2015-2026*. The University of Queensland (UQ), University of California San Diego (UCSD), DOI: https://doi.org/10.14264/3727e4b
