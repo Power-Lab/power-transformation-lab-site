@@ -18,7 +18,7 @@ renewable_energy_planning:
 
     - title: "Green Electricity for Industry"
       summary: "Modeling cost-effective pathways to decarbonize industry considering captive power and low-carbon grid connection options."
-      image: /img/green-electricity-fig-3.3.png
+      image: /img/projects/renewable_energy_planning/green-electricity-fig.png
       image_credit: "Figure 3.3, Indonesia industry captive generation report (CC BY)"
       related:
         - title: "Advancing Low-Carbon Industry Transition: Decarbonizing Industrial Captive Generation in Indonesia"
