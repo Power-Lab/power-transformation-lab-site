@@ -28,7 +28,7 @@ Reaching high penetrations (>50%) of intermittent renewable energy requires care
 ## Global trade and industrial policy in clean energy supply chains
 
 [![Critical Mineral Bottlenecks Constrain Sub-Technology Choices in Low-Carbon Energy Deployment](img/research/critical-mineral-demand-figure.jpg)](https://pwrlab.org/2025/09/19/critical-mineral-bottlenecks-sub-technology.html)
-Clean energy manufacturing is concentrated in a few countries, China in particular. Governments are responding with industrial policies, trade barriers, and investment screening, which aim to build domestic industry and reduce supply risks but can raise costs and slow deployment. Our work combines trade and investment data, supply chain and cost models, and policy analysis to measure how these policies affect the cost and pace of the clean energy transition.
+Clean energy manufacturing is concentrated in a few countries, China in particular. Governments are responding with industrial policies, trade barriers, and investment screening, which aim to build domestic industry, reduce supply risks and ensure durability of policies, but can raise costs and slow deployment. Our work combines trade and investment data, supply chain and cost models, and policy analysis to measure how these policies affect both the political economy and the cost and pace of the clean energy transition.
 
 {% assign clean_energy_posts = site.posts
   | where_exp: "post", "post.tags contains 'clean_energy_trade' and post.tags contains 'featured'"
