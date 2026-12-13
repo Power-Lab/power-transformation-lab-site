@@ -8,7 +8,7 @@ image: /img/transmission_tower.jpg
 
 ## (Archived)
 
-**_These positions have already been filled. Please see [Opportunities](/opportunities.html) for current openings._**
+**_These positions have already been filled. Please see [Opportunities](/opportunities) for current openings._**
 
 ## Research Assistant on Vietnam's Power Sector Decarbonization
 

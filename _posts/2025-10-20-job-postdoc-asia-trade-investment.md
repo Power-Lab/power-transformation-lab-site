@@ -6,7 +6,7 @@ tags: [post]
 image: /img/China_transformer.jpg
 ---
 
-**This post is archived. Please check the [Opportunities Page](/opportunities.html) for current postings.**
+**This post is archived. Please check the [Opportunities Page](/opportunities) for current postings.**
 
 
 The Power Transformation Lab (https://pwrlab.org/) at the University of California San Diego is seeking a highly motivated Postdoctoral Research Scholar to contribute to a two-year project focused on helping Southeast and South Asian countries balance trade and investment with their decarbonization goals. The successful candidate will work with a team of researchers from the UCSD School of Global Policy and Strategy and Griffith University, and with numerous civil society organizations in the region.

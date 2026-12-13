@@ -6,7 +6,7 @@ tags: [post]
 image: /img/China_transmission.png
 ---
 
-**This post is archived. Please check the [Opportunities Page](/opportunities.html) for current postings.**
+**This post is archived. Please check the [Opportunities Page](/opportunities) for current postings.**
 
 DESCRIPTION
 
