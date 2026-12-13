@@ -27,7 +27,7 @@ renewable_energy_planning:
           post: "2025-10-17-carbon-neutrality-pathways-china"
           icon: "far fa-file-alt"
 
-    - name: "Indonesia island and industrial park model"
+    - name: "Grid And Renewable Utilization and Deployment Analysis Model"
       description: "Optimizes capacity planning and operations in major Indonesian island grids. It also optimizes emissions reductions in captive power facilities, considering plant-level options such as captive renewable energy and grid upgrades."
       links:
         - label: "GitHub"
