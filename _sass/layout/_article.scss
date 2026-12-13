@@ -30,19 +30,6 @@
 
 // Paper pages
 .layout--paper {
-  // figures in the text: at most 720px wide and centered, caption under them at the same width
-  .article__content p > img {
-    display: block;
-    max-width: 720px;
-    width: 100%;
-    margin: 24px auto 8px;
-  }
-  .article__content p > img + em {
-    display: block;
-    max-width: 720px;
-    margin: 0 auto;
-  }
-
   // the citation under "Recommended citation:"
   .paper-citation {
     background: #f4f5f2;
