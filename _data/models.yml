@@ -87,7 +87,7 @@ power_markets:
           icon: "fas fa-globe"
 
 general_resources:
-  title: "General Resources"
+  title: "General resources"
   entries:
     - name: "Power Systems Optimization Course"
       description: "Course materials introducing the theory and mathematics of constrained optimization in power systems. They develop canonical problems including economic dispatch, unit commitment, optimal network power flow, and capacity planning, and are co-developed with Jesse Jenkins of Princeton University."
