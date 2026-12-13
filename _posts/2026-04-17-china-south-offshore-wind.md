@@ -17,8 +17,8 @@ From a system planner's perspective, these results suggest that embedding operat
 
 Detailed modeling and policy analysis can be found in the links below.
 
-[Executive Summary (Chinese and English)](https://www.law.berkeley.edu/wp-content/uploads/2026/03/Offshore-wind-Executive-Summary-Feb-2026.pdf) \
-[Full Report (English)](https://www.law.berkeley.edu/wp-content/uploads/2026/03/Offshore-wind-Report-Feb-2026.pdf)
+[Executive Summary (Chinese and English)](https://www.law.berkeley.edu/wp-content/uploads/archive/2026/03/Offshore-wind-Executive-Summary-Feb-2026.pdf) \
+[Full Report (English)](https://www.law.berkeley.edu/wp-content/uploads/archive/2026/03/Offshore-wind-Report-Feb-2026.pdf)
 
 
 Recommended citation:
