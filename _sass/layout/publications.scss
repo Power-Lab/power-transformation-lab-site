@@ -1,31 +1,59 @@
 .layout__publications {
-  .article-title {
-    font-size: 1.4rem;
-    color: rgba(0,0,0,0.95)
+  // one entry: title line, then the citation, with a thin divider between entries
+  .article-container {
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
   }
+
+  .article-title {
+    margin: 0 0 4px;
+    font-size: 1.15rem;
+    font-weight: 500;
+    line-height: 1.4;
+
+    a {
+      color: rgba(0,0,0,0.87);
+      &:hover {
+        color: $main-color-3;
+      }
+    }
+  }
+
+  .article-year {
+    font-weight: 400;
+    color: rgba(0,0,0,0.5);
+  }
+
   .citation {
-    margin-left: 32px;
-    font-size: 1rem;
-    line-height: 1.5rem;
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: rgba(0,0,0,0.6);
   }
 
   #show-all {
-    padding: 10px 8px 6px 8px;
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid $main-color-3;
     border-radius: 2px;
-    background-color: $main-color-3;
-    color: $text-color-1;
-    box-shadow: 6px 6px 10px 0px rgba(0,0,0,.3);
-    font-family: "Josefin Sans", sans-serif
+    color: $main-color-3;
+    font-family: "Josefin Sans", sans-serif;
+    &:hover {
+      background-color: $main-color-3;
+      color: $text-color-1;
+    }
   }
 
   .section-header {
     border-left: 6px solid $main-color-3;
-    padding: 8px 12px;
-    margin-top: 64px;
+    padding: 4px 12px;
+    margin-top: 56px;
+    margin-bottom: 8px;
   }
+
   @include media-breakpoint-down(lg) {
-    article-title {
-      font-size: 1rem;
+    .article-title {
+      font-size: 1.05rem;
     }
   }
 }
