@@ -1,11 +1,4 @@
-{% assign prev_year = "" %}
 {% for article in include.article_list %}
-
-  {% assign year = article.date | date: "%Y" %}
-  {% if year != prev_year %}
-    <h3 class="year-header">{{ year }}</h3>
-    {% assign prev_year = year %}
-  {% endif %}
 
   {% assign topic = "none" %}
 
