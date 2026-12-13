@@ -42,6 +42,10 @@
   .triple-box-container .box {
     transition: opacity 0.2s, box-shadow 0.2s;
   }
+  // extra room above the theme boxes when a theme link scrolls to them
+  .triple-box-container {
+    scroll-margin-top: 40px;
+  }
   &.is-filtered .triple-box-container .box:not(.is-active) {
     opacity: 0.35;
     box-shadow: none;
