@@ -4,6 +4,8 @@ title: "Asia-Pacific's Green Economic Transitions at the Intersection of Cleante
 subtitle: "Nedopil, C., Davidson, M., O'Neill, J., Perez-Corsini, A., Qian, Y. & Niu, T. <i>The University of Queensland (UQ), University of California San Diego (UCSD)</i>."
 tags: [papers, clean_energy_trade, working_and_reports, featured, home]
 image: /img/projects/clean_energy_trade/asia-decarbonization-figure.png
+paper_link_text: "Report"
+paper_link_url: "https://asia-transitions.org/asia-pacifics-green-economic-transitions-at-the-intersection-of-cleantech-trade-investment-and-utilization-2015-2026/"
 ---
 
 This new in-depth analysis of Asia-Pacific green economic transition analyzes cleantech and green trade, investment in manufacturing and utilization of solar, wind, batteries, New Energy Vehicles (NEVs) and related equipment. It is co-written by Christoph Nedopil (UQ), Michael Davidson (UCSD), Jieun O’Neill (UCSD), Andres Perez-Corsini (UCSD), Sandy Qian (UCSD), and Tong Niu (UQ).

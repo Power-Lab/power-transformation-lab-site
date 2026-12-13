@@ -3,7 +3,8 @@ layout: paper
 title: 'Toward a Political Economy Framework for Wind Integration: Does China Break the Mould?'
 subtitle: 'Davidson, M. R., Kahrl, F., and Karplus, V. J. In <i>The Political Economy of Clean Energy Transitions.</i>'
 tags: [papers, political_economy]
-
+paper_link_text: "Download Book (Open Source)"
+paper_link_url: "https://global.oup.com/academic/product/the-political-economy-of-clean-energy-transitions-9780198802242?lang=en&cc=nl"
 ---
 
 

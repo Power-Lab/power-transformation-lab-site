@@ -4,7 +4,8 @@ title: "Renewable Energy Pathways to Carbon Neutrality in China"
 subtitle: "California-China Climate Institute, Power Transformation Lab, Institute of Energy, Environment and Economy"
 tags: [papers, renewable_energy_planning, refereed_and_other]
 image: /img/windfarm.jpg
-
+paper_link_text: "Download Publication"
+paper_link_url: "https://ccci.berkeley.edu/sites/default/files/Renewable%20Energy%20Pathways%20to%20Carbon%20Neutrality%20in%20China%20May%202023.pdf"
 ---
 
 China has announced ambitious climate policy goals of reaching peak carbon emissions by 2030 and carbon neutrality by 2060.1 To achieve these goals, it is crucial to decarbonize the largest carbon- emitting source, the power sector, which further enables the electrification of other sectors such as transportation, industry, and buildings. This process requires a large increase in low-carbon renewable energy and complementary infrastructure, including storage and transmission. While these long-term objectives are clear, the deployment structure, pace, and distributional impacts are uncertain. To address this gap, we developed a novel modeling approach with a high spatial and temporal resolution to identify feasible and efficient pathways for deploying renewables, storage systems, and transmission lines, by decade, from 2020 to 2060.2 From a policy-making perspective, understanding low-carbon pathways provides national and subnational governments information needed to anticipate, plan for, and address a wide range of bottlenecks that will arise with this unprecedented transformation. Our analysis helps support a more effective, efficient, and equitable clean energy transition for China.
