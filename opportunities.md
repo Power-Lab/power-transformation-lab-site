@@ -28,7 +28,7 @@ We are currently hiring undergraduate researcher positions in the areas of AI/LL
 If you are a prospective PhD student, please include in your inquiry (**{{ site.author.email }}**):
 
 - CV and transcript(s)
-- Research interests (the team's [research areas](research/) are a good start to see what we do, but we are also interested in what you want to do)
+- Research interests (the team's [research areas](/research) are a good start to see what we do, but we are also interested in what you want to do)
 - If you are a fellowship recipient with funding
 
 You should consult the [Power and Energy Systems Group @ UCSD][ucsd-pes] for more information on the school's programs and application advice.

@@ -19,7 +19,7 @@ Lab members **Arjun Sawhney** and **Isac Lee**, and non-presenting author **Jeff
 
 Great work, everyone!
 
-Read member bios [here](/about/).
+Read member bios [here](/team).
 
 
 

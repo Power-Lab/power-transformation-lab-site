@@ -29,7 +29,7 @@ Lab members -- **Arjun Sawhney**, **Justin Lu**, **Rambo Shi**, **Jeffrey Feng**
 
 Great work, everyone!
 
-Read member bios [here](/about/).
+Read member bios [here](/team).
 
 
 
