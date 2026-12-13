@@ -1,4 +1,10 @@
 .layout__publications {
+  // The page column sizes itself to its widest line of text. Filtering to a
+  // theme with only shorter titles made the column narrower, so the theme
+  // boxes wrapped onto two lines. Always take the full column width.
+  width: 100vw;
+  max-width: 100%;
+
   // one entry: title line, then the citation, with a thin divider between entries
   .article-container {
     padding: 14px 0;
@@ -47,7 +53,6 @@
   .show-all-row {
     display: none;
     margin-top: -8px;
-    text-align: right;
   }
   &.is-filtered .show-all-row {
     display: block;
