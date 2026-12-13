@@ -8,10 +8,29 @@ type: article
   source0=layout.sharing source1=page.sharing -%}
 {%- assign _sharing = __return -%}
 
-<div class="layout--article">
+<div class="layout--article layout--paper">
   {%- include article/top/custom.html -%}
 
-  <div class="article__content" itemprop="articleBody">{{ content }}</div>
+  {%- comment -%}
+    Put the citation(s) after "Recommended citation:" in a light grey box.
+    The label itself stays as written. A "Related work:" block after the
+    citation (one paper has it) stays outside the box.
+  {%- endcomment -%}
+  {%- assign _cite_marker = "<p>Recommended citation:</p>" -%}
+  {%- if content contains _cite_marker -%}
+    {%- assign _parts = content | split: _cite_marker -%}
+    {%- assign _after = _parts[1] -%}
+    {%- assign _related = "" -%}
+    {%- if _after contains "<p>Related work:</p>" -%}
+      {%- assign _rel_parts = _after | split: "<p>Related work:</p>" -%}
+      {%- assign _after = _rel_parts[0] -%}
+      {%- capture _related -%}<p>Related work:</p>{{ _rel_parts[1] }}{%- endcapture -%}
+    {%- endif -%}
+    {%- capture _content -%}{{ _parts[0] }}{{ _cite_marker }}<div class="paper-citation">{{ _after }}</div>{{ _related }}{%- endcapture -%}
+  {%- else -%}
+    {%- assign _content = content -%}
+  {%- endif -%}
+  <div class="article__content" itemprop="articleBody">{{ _content }}</div>
 
   {%- if _sharing -%}
     <section class="article__sharing d-print-none">{%- include sharing.html -%}</section>
