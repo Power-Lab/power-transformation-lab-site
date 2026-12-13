@@ -14,7 +14,6 @@ Reaching high penetrations (>50%) of intermittent renewable energy requires care
 
 <figure class="research-theme__figure" markdown="1">
 [![Reaching carbon neutrality in China: Temporal and subnational limitations of renewable energy scale-up](/img/research/inter-provincial-transmission-figure.jpg)]({% post_url 2025-10-17-carbon-neutrality-pathways-china %})
-<figcaption>Fig. 5, Zhang et al. (2025), Advances in Applied Energy (CC BY)</figcaption>
 </figure>
 
 {% assign renewable_posts = site.posts
@@ -42,7 +41,6 @@ Clean energy manufacturing is concentrated in a few countries, China in particul
 
 <figure class="research-theme__figure" markdown="1">
 [![Critical Mineral Bottlenecks Constrain Sub-Technology Choices in Low-Carbon Energy Deployment](img/research/critical-mineral-demand-figure.jpg)](https://pwrlab.org/2025/09/19/critical-mineral-bottlenecks-sub-technology.html)
-<figcaption>Fig. 5, Zhang et al. (2025), Advances in Applied Energy (CC BY)</figcaption>
 </figure>
 
 {% assign clean_energy_posts = site.posts
@@ -70,7 +68,6 @@ Grid integration of renewable energy depends on the structure of operations and 
 <figure class="research-theme__figure" markdown="1">
 
 [![China’s power market reform for a high-renewable future: Key drivers, market design, and prospects](img/research/china-power-market-figure.jpg)](https://pwrlab.org/2026/09/23/china-power-market-reform-high-renewable-future.html)
-<figcaption>Fig. 5, Zhang et al. (2025), Advances in Applied Energy (CC BY)</figcaption>
 </figure>
 
 {% assign power_markets_posts = site.posts
@@ -99,7 +96,6 @@ Sustainable transitions are shaped by political economy features, such as instit
 <figure class="research-theme__figure" markdown="1">
 
 [![Simulating institutional heterogeneity in sustainability science](img/research/sustainability-transition-figure.jpg)](https://pwrlab.org/2024/02/15/simulating-institutions-sustainability-modeling.html)
-<figcaption>Fig. 5, Zhang et al. (2025), Advances in Applied Energy (CC BY)</figcaption>
 </figure>
 
 {% assign political_economy_posts = site.posts

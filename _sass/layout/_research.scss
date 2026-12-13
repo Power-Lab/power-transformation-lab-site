@@ -36,8 +36,9 @@
     border-bottom: 1px solid #658129;
   }
 
+  // theme headings: 2rem (32px) so the long ones fit on one line
   #lab-focus h2 {
-    font-size: map-get($base, font-size-h2-xl);
+    font-size: 2rem;
   }
 
   p {
