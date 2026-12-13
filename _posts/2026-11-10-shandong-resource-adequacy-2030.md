@@ -4,6 +4,8 @@ title: "Shandong’s 2030 Resource Adequacy Outlook: A Prefecture-Level Analysis
 subtitle: "Davidson, M., Wei, M., Dupuy, M., Gao, C., & Jiang, Y. <i>Electricity Market Tracker Technical Report</i>."
 tags: [papers, renewable_energy_planning, working_and_reports, featured, home]
 image: /img/coal-plant-sm.jpg
+paper_link_text: "Report"
+paper_link_url: "https://emtracker.org/research/shandongs-2030-resource-adequacy-outlook-a-prefecture-level-analysis-under-the-low-carbon-transition/"
 ---
 
 This report presents a 2030 resource adequacy outlook for Shandong Province using a prefecture-level power system operations model. It evaluates different development pathways for coal, wind, solar, and energy storage, and assesses system resilience under stress tests involving interprovincial HVDC outages and extreme weather.

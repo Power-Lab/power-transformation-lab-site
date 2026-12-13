@@ -4,7 +4,8 @@ title: "Spatially resolved land and grid model of carbon neutrality in China"
 subtitle: "Zhang, D., Zhu, Z., Chen, S., Zhang, C., Lu, X., Zhang, X., … Davidson, M. R. <i>PNAS</i>."
 tags: [papers, renewable_energy_planning, journal_article]
 image: /img/ne_wind_farm.jpg
-
+paper_link_text: "Open access article"
+paper_link_url: "https://www.pnas.org/doi/10.1073/pnas.2306517121"
 ---
 
 China has committed to achieve net carbon neutrality by 2060 to combat global climate change, which will require unprecedented deployment of negative emissions technologies, renewable energies (RE), and complementary infrastructure. At terawatt-scale deployment, land use limitations interact with operational and economic features of power systems. To address this, we developed a spatially resolved resource assessment and power systems planning optimization that models a full year of power system operations, sub-provincial RE siting criteria, and transmission connections. Our modeling results show that wind and solar must be expanded to 2,000 to 3,900 GW each, with one plausible pathway leading to 300 GW/yr combined annual additions in 2046 to 2060, a three-fold increase from today. Over 80% of solar and 55% of wind is constructed within 100 km of major load centers when accounting for current policies regarding land use. Large-scale low-carbon systems must balance key trade-offs in land use, RE resource quality, grid integration, and costs. Under more restrictive RE siting policies, at least 740 GW of distributed solar would become economically feasible in regions with high demand, where utility-scale deployment is limited by competition with agricultural land. Effective planning and policy formulation are necessary to achieve China’s climate goals.

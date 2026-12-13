@@ -4,6 +4,8 @@ title: "Selective Openness: A Framework for Chinese Direct Investment in the Uni
 subtitle: "Task Force on U.S.-China Policy Working Group, Cowhey, P. (Chair). Clean energy stress test by Davidson, M. & Nahm, J. <i>UC San Diego 21st Century China Center</i>."
 tags: [papers, clean_energy_trade, working_and_reports, featured, home]
 image: /img/2026-selective-openness-cover.jpg
+paper_link_text: "Full Report (PDF)"
+paper_link_url: "https://china.ucsd.edu/_files/21ccc-report_selective-openness_2026.pdf"
 ---
 
 This policy report on Chinese Direct Investment in the U.S. introduces a framework of “selective openness” and offers recommendations for a more predictable, transparent, and risk-based U.S. investment policy toward China.

@@ -44,3 +44,26 @@
     }
   }
 }
+
+// author line, with the paper's main link on the right (paper pages)
+.article__subline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.article__paper-link {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 4px;
+  background: $main-color-3;
+  color: #fff !important;
+  font-size: 1rem;
+  font-weight: 500;
+  white-space: nowrap;
+  &:hover {
+    opacity: 0.85;
+    text-decoration: none;
+  }
+}

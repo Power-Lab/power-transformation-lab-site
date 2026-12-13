@@ -4,7 +4,8 @@ title: "Advancing Low-Carbon Industry Transition: Decarbonizing Industrial Capti
 subtitle: "A Gnapathy, K., Chen, L., & Davidson, M. R. <i>Technical Report</i>"
 tags: [papers, working_and_reports, renewable_energy_planning, featured, home]
 image: /img/industrial_park.jpg
-
+paper_link_text: "Report"
+paper_link_url: "https://doi.org/10.5281/zenodo.17345968"
 ---
 
 Indonesia is attempting to transition its energy system from coal while ensuring reliable and affordable electricity. The international community, for example the Just Energy Transition Partnership (JETP) and bilateral Memorandum of Understandings (MOU), have offered financial and technical support for Indonesia’s clean energy transition, but investment plans leave crucial gaps in terms of phase-out and replacement of existing captive coal power plants. These facilities contribute significantly to national greenhouse gas emissions and are

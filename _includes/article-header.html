@@ -20,7 +20,13 @@
 
       {% if page.subtitle %}
       <hr>
-      <span class="{{ include.type }}-subheading">{{ page.subtitle }}</span>
+      <div class="article__subline">
+        <span class="{{ include.type }}-subheading">{{ page.subtitle }}</span>
+        {%- if page.paper_link_url -%}
+          {%- comment -%} the paper's main link, also shown at the bottom of the page {%- endcomment -%}
+          <a class="article__paper-link" href="{{ page.paper_link_url }}">{{ page.paper_link_text }} &#8599;</a>
+        {%- endif -%}
+      </div>
   {% endif %}
       {%- endif -%}
       {%- if _show_edit_on_github -%}
