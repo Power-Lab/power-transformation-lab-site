@@ -72,7 +72,12 @@ document.addEventListener("DOMContentLoaded", () => {
   if (topic) {
     const button = Array.from(document.querySelectorAll("a.box"))
       .find(b => b.getAttribute("href") === topic)
-    if (button) button.click()
+    if (button) {
+      button.click()
+      // coming from a theme link (e.g. the Research page): jump to the filter
+      // boxes so the filtered list is in view, like the Projects and Models links
+      button.closest(".triple-box-container").scrollIntoView({ block: "start" })
+    }
   }
 })
 
