@@ -7,7 +7,7 @@
 
   .article-title {
     margin: 0 0 4px;
-    font-size: 1.15rem;
+    font-size: 1.4rem;
     font-weight: 500;
     line-height: 1.4;
 
@@ -26,7 +26,7 @@
 
   .citation {
     margin: 0;
-    font-size: 0.95rem;
+    font-size: 1rem;
     line-height: 1.5;
     color: rgba(0,0,0,0.6);
   }
@@ -51,9 +51,4 @@
     margin-bottom: 8px;
   }
 
-  @include media-breakpoint-down(lg) {
-    .article-title {
-      font-size: 1.05rem;
-    }
-  }
 }
