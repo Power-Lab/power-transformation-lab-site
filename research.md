@@ -25,9 +25,9 @@ Reaching high penetrations (>50%) of intermittent renewable energy requires care
 
 {% include research-post-list.html
     posts=renewable_posts
-    projects_link="/projects.html#renewable_energy_planning"
-    papers_link="/publications.html#renewable_energy_planning"
-    models_link="/models_and_data.html#renewable-energy-planning"
+    projects_link="/projects#renewable_energy_planning"
+    papers_link="/publications#renewable_energy_planning"
+    models_link="/models_and_data#renewable-energy-planning"
     project_theme="renewable energy"
 %}
 
@@ -40,7 +40,7 @@ Reaching high penetrations (>50%) of intermittent renewable energy requires care
 Clean energy manufacturing is concentrated in a few countries, China in particular. Governments are responding with industrial policies, trade barriers, and investment screening, which aim to build domestic industry, reduce supply risks and ensure durability of policies, but can raise costs and slow deployment. Our work combines trade and investment data, supply chain and cost models, and policy analysis to measure how these policies affect both the political economy and the cost and pace of the clean energy transition.
 
 <figure class="research-theme__figure" markdown="1">
-[![Critical Mineral Bottlenecks Constrain Sub-Technology Choices in Low-Carbon Energy Deployment](img/research/critical-mineral-demand-figure.jpg)](https://pwrlab.org/2025/09/19/critical-mineral-bottlenecks-sub-technology.html)
+[![Critical Mineral Bottlenecks Constrain Sub-Technology Choices in Low-Carbon Energy Deployment](img/research/critical-mineral-demand-figure.jpg)](https://pwrlab.org/2025/09/19/critical-mineral-bottlenecks-sub-technology)
 </figure>
 
 {% assign clean_energy_posts = site.posts
@@ -52,9 +52,9 @@ Clean energy manufacturing is concentrated in a few countries, China in particul
 
 {% include research-post-list.html
     posts=clean_energy_posts
-    projects_link="/projects.html#clean_energy_trade"
-    papers_link="/publications.html#clean_energy_trade"
-    models_link="/models_and_data.html#clean-energy-trade"
+    projects_link="/projects#clean_energy_trade"
+    papers_link="/publications#clean_energy_trade"
+    models_link="/models_and_data#clean-energy-trade"
     project_theme="supply chain"
 %}
 </section>
@@ -67,7 +67,7 @@ Grid integration of renewable energy depends on the structure of operations and 
 
 <figure class="research-theme__figure" markdown="1">
 
-[![China’s power market reform for a high-renewable future: Key drivers, market design, and prospects](img/research/china-power-market-figure.jpg)](https://pwrlab.org/2026/09/23/china-power-market-reform-high-renewable-future.html)
+[![China’s power market reform for a high-renewable future: Key drivers, market design, and prospects](img/research/china-power-market-figure.jpg)](https://pwrlab.org/2026/09/23/china-power-market-reform-high-renewable-future)
 </figure>
 
 {% assign power_markets_posts = site.posts
@@ -79,9 +79,9 @@ Grid integration of renewable energy depends on the structure of operations and 
 
 {% include research-post-list.html
     posts=power_markets_posts
-    projects_link="/projects.html#power_markets"
-    papers_link="/publications.html#power_markets"
-    models_link="/models_and_data.html#power-markets"
+    projects_link="/projects#power_markets"
+    papers_link="/publications#power_markets"
+    models_link="/models_and_data#power-markets"
     project_theme="power market"
 %}
 
@@ -95,7 +95,7 @@ Sustainable transitions are shaped by political economy features, such as instit
 
 <figure class="research-theme__figure" markdown="1">
 
-[![Simulating institutional heterogeneity in sustainability science](img/research/sustainability-transition-figure.jpg)](https://pwrlab.org/2024/02/15/simulating-institutions-sustainability-modeling.html)
+[![Simulating institutional heterogeneity in sustainability science](img/research/sustainability-transition-figure.jpg)](https://pwrlab.org/2024/02/15/simulating-institutions-sustainability-modeling)
 </figure>
 
 {% assign political_economy_posts = site.posts
@@ -107,8 +107,8 @@ Sustainable transitions are shaped by political economy features, such as instit
 
 {% include research-post-list.html
     posts=political_economy_posts
-    projects_link="/projects.html#political_economy"
-    papers_link="/publications.html#political_economy"
+    projects_link="/projects#political_economy"
+    papers_link="/publications#political_economy"
     project_theme="political economy"
 %}
 
