@@ -76,7 +76,10 @@ document.addEventListener("DOMContentLoaded", () => {
       button.click()
       // coming from a theme link (e.g. the Research page): jump to the filter
       // boxes so the filtered list is in view, like the Projects and Models links
-      button.closest(".triple-box-container").scrollIntoView({ block: "start" })
+      // (after the page has fully loaded, or the browser's own load-time scroll undoes it)
+      window.addEventListener("load", () => setTimeout(() => {
+        button.closest(".triple-box-container").scrollIntoView({ block: "start" })
+      }, 0))
     }
   }
 })
