@@ -1,3 +1,13 @@
+// true if a visible article follows this year heading before the next year or section heading
+function hasVisibleArticleInYear(h3) {
+    let el = h3.nextElementSibling
+    while (el && !el.matches("h2, h3")) {
+        if (el.classList.contains("article-container") && el.style.display !== "none") return true
+        el = el.nextElementSibling
+    }
+    return false
+}
+
 function hasArticleContainerAfterH2(h2Element) {
     // Get the parent of the h2Element
     let parent = h2Element.parentElement;
@@ -54,6 +64,10 @@ document.addEventListener("DOMContentLoaded", () => {
           h2.style.display = "none"
         }
       })
+      // hide year headings with no visible entries under them
+      document.querySelectorAll("h3.year-header").forEach(h3 => {
+        h3.style.display = hasVisibleArticleInYear(h3) ? "block" : "none"
+      })
     })
   })
   document.querySelector("#show-all").addEventListener("click", e => {
@@ -63,8 +77,8 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll("div.article-container").forEach(div => {
       div.style.display = "block"
     })
-    document.querySelectorAll("h2.section-header").forEach(h2 => {
-      h2.style.display = "block"
+    document.querySelectorAll("h2.section-header, h3.year-header").forEach(h => {
+      h.style.display = "block"
     })
   })
 
