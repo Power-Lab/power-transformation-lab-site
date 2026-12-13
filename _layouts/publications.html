@@ -13,7 +13,7 @@ layout: hero_page
     link4 = "political_economy"
   %}
 
-  <p><a id="show-all" href="">Show all</a></p>
+  <p class="show-all-row"><a id="show-all" href="">Show all publications</a></p>
 
   {%- assign papers_list = site.posts | where_exp:"item","item.tags contains 'papers'" -%}
 

@@ -36,6 +36,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const filterTitle = box.getAttribute("href")
     box.addEventListener("click", e => {
       e.preventDefault()
+      // mark the chosen theme so the filter state is visible
+      document.querySelector(".layout__publications").classList.add("is-filtered")
+      document.querySelectorAll("a.box").forEach(b => b.classList.toggle("is-active", b === box))
       document.querySelectorAll("div.article-container").forEach(div => {
         if (div.getAttribute("data-encode-topic") == filterTitle) {
           div.style.display = "block";
@@ -55,6 +58,8 @@ document.addEventListener("DOMContentLoaded", () => {
   })
   document.querySelector("#show-all").addEventListener("click", e => {
     e.preventDefault()
+    document.querySelector(".layout__publications").classList.remove("is-filtered")
+    document.querySelectorAll("a.box").forEach(b => b.classList.remove("is-active"))
     document.querySelectorAll("div.article-container").forEach(div => {
       div.style.display = "block"
     })
