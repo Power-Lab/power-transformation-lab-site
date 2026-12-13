@@ -31,4 +31,9 @@
   .article-list h2 {
     font-size: 1.5rem;
   }
+
+  // post excerpts: 16px like the rest of the body text on list pages
+  .item__description, .item__description .article__content {
+    font-size: 1rem;
+  }
 }
