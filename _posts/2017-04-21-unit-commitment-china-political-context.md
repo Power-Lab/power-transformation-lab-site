@@ -3,7 +3,8 @@ layout: paper
 title: "Modeling Unit Commitment in Political Context: Case of China's Partially Restructured Electricity Sector"
 subtitle: Davidson, M. R., Pérez-Arriaga, J. I. CEEPR Working Paper.
 tags: [papers, power_markets, working_and_reports]
-
+paper_link_text: "CEEPR Brief"
+paper_link_url: "http://ceepr.mit.edu/publications/working-papers/663"
 ---
 
 

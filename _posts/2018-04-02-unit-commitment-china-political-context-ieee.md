@@ -3,7 +3,8 @@ layout: paper
 title: "Modeling Unit Commitment in Political Context: Case of China's Partially Restructured Electricity Sector"
 subtitle: Davidson, M. R., Pérez-Arriaga, J. I. <i>IEEE Transactions on Power Systems</i>.
 tags: [papers, power_markets, journal_article]
-
+paper_link_text: "**Final publication**"
+paper_link_url: "http://ieeexplore.ieee.org/document/8329554/"
 ---
 
 

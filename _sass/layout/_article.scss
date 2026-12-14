@@ -27,3 +27,36 @@
     text-align: right;
   }
 }
+
+// Paper pages
+.layout--paper {
+  // the citation under "Recommended citation:"
+  .paper-citation {
+    background: #f4f5f2;
+    border-left: 3px solid $main-color-3;
+    padding: 16px 20px;
+    margin: 8px 0 24px;
+    p {
+      margin: 0;
+    }
+    p + p {
+      margin-top: 12px;
+    }
+  }
+}
+
+// author line, with the paper's main link on the right (paper pages)
+.article__subline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.article__paper-link {
+  // plain green link, like the same link at the bottom of the page
+  font-weight: 500;
+  white-space: nowrap;
+  @include link-colors($main-color-3);
+}
+

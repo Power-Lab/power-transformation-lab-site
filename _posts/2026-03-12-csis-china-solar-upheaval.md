@@ -4,7 +4,8 @@ title: "China’s Solar Industry Is in Upheaval—The Effects Will Be Global"
 subtitle: "Davidson, M. & Qian, S. <i>CSIS</i>"
 tags: [papers, clean_energy_trade, working_and_reports, featured, home]
 image: https://csis-website-prod.s3.amazonaws.com/s3fs-public/styles/990x430/s3/2026-03/GettyImages-2194966973_cropped.jpg
-
+paper_link_text: "Read Full Brief"
+paper_link_url: "https://www.csis.org/analysis/chinas-solar-industry-upheaval-effects-will-be-global"
 ---
 
 Over the past few years, China’s solar industry has entered a period of intense upheaval. Price wars and margin compression have forced industry leaders—including Jinko Solar, Trina Solar, and JA Solar—to report significant losses. These firms, along with LONGi Green Energy and Tongwei—the industry’s top five—slashed their workforce by over 30 percent in 2024. The market is facing industry consolidation and exits not seen in over a decade, as over 40 smaller firms have filed for bankruptcy, been acquired, or exited the market. Chinese regulators are accelerating this process, which will have ripple effects across global solar markets.

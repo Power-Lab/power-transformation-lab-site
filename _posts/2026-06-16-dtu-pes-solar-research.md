@@ -15,4 +15,4 @@ Jenny presented her research poster “Socio-Political Factors Driving Solar Dep
 
 Jenny also attended the 249th Electrochemical Society (ECS) Meeting from May 24–28 in Seattle, Washington. The ECS Meetings covered research from basic electrochemistry and solid state science up to the device-level focused on the theme of sustainable technologies such as batteries and fuel cells. She presented her research “From Images to Insights: A Statistical Metric for Quantifying Lithium Metal Morphology Evolution.” She received a Student Presentation Award for this work.  
 
-[More information about this study can be found here.](https://pwrlab.org/2025/07/15/lithium-morphology-deposition-uniformity.html)
+[More information about this study can be found here.](https://pwrlab.org/2025/07/15/lithium-morphology-deposition-uniformity)

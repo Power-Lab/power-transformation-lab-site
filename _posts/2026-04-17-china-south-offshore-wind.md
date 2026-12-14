@@ -4,7 +4,8 @@ title: "Offshore Wind Power and Resource Adequacy in the China Southern Grid"
 subtitle: "Wei, M., Zhang, Z., Cui, X., Kahrl, F., & Davidson, M. <i>California-China Climate Institute</i>"
 tags: [papers, renewable_energy_planning, working_and_reports, featured, home]
 image: /img/ccci_offshore_fig_16_guangdong_nse_map_small.png
-
+paper_link_text: "Full Report (English)"
+paper_link_url: "https://www.law.berkeley.edu/wp-content/uploads/archive/2026/03/Offshore-wind-Report-Feb-2026.pdf"
 ---
 
 China’s power grid is facing several challenges to reliability. While demand continues to grow, new resources are coming online, which change previous patterns. China’s Southern Grid has a particularly unique situation, given its largest consuming province, Guangdong, is reliant on imported hydropower, which can face transmission constraints as well as low rainfall. Offshore wind has the potential to address some of these challenges, particularly during system stress periods of coincident high demand and low supply events.
@@ -17,8 +18,8 @@ From a system planner's perspective, these results suggest that embedding operat
 
 Detailed modeling and policy analysis can be found in the links below.
 
-[Executive Summary (Chinese and English)](https://www.law.berkeley.edu/wp-content/uploads/2026/03/Offshore-wind-Executive-Summary-Feb-2026.pdf) \
-[Full Report (English)](https://www.law.berkeley.edu/wp-content/uploads/2026/03/Offshore-wind-Report-Feb-2026.pdf)
+[Executive Summary (Chinese and English)](https://www.law.berkeley.edu/wp-content/uploads/archive/2026/03/Offshore-wind-Executive-Summary-Feb-2026.pdf) \
+[Full Report (English)](https://www.law.berkeley.edu/wp-content/uploads/archive/2026/03/Offshore-wind-Report-Feb-2026.pdf)
 
 
 Recommended citation:

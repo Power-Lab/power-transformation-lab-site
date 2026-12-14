@@ -4,7 +4,8 @@ title: "Creating Subnational Climate Institutions in China"
 subtitle: "Davidson, M. R. Discussion Paper. <i>Harvard Project on Climate Agreements</i>."
 tags: [papers, political_economy, working_and_reports]
 image: /img/subnational_climate_Fig2_org_chart-sm.png
-
+paper_link_text: "Download Full Paper"
+paper_link_url: "https://www.belfercenter.org/publication/creating-subnational-climate-institutions-china"
 ---
 
 China’s party-state consists of multiple nested hierarchies of bureaucrats and officials accountable to a common leadership, yet it also gives substantial autonomy to lower levels of government in pursuing various objectives. By some fiscal measures, China is the most decentralized country in the world. As such, China’s particular flavor of “quasi-federal” control, as well as its integration of party and state, will heavily influence and constrain options for controlling greenhouse gas (GHG) emissions in the economy. This paper describes the evolution of decentralization over the reform period that began in China in 1978, different theories of institutional change in China, and how the empirical and theoretical literatures help us understand the development of institutions for governing GHG-emitting activities.

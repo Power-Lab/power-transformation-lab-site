@@ -20,8 +20,7 @@
 
   <div class="article-container" data-encode-topic="{{topic}}"
     data-encode-type="{{type}}">
-    <a href="{{site.baseurl}}{{ article.url }}"<h4 class="article-title">{{ article.title }} ({{ article.date |
-        date: "%Y" }})</h4></a>
+    <h4 class="article-title"><a href="{{site.baseurl}}{{ article.url }}">{{ article.title }}</a> <span class="article-year">({{ article.date | date: "%Y" }})</span></h4>
     <p class="citation">{{ article.subtitle }}</p>
   </div>
 {% endfor %}

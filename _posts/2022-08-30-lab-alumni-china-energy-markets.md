@@ -7,7 +7,7 @@ image: "https://drive.google.com/uc?export=view&id=1tMB52u7Qa_qMX98mw58OyXh-Yxvg
 
 ---
 
-[Lab alumni](/about/) have taken research positions at leading organizations on China's energy markets.
+[Lab alumni](/team) have taken research positions at leading organizations on China's energy markets.
 
 ![2022 Grads](https://drive.google.com/uc?export=view&id=1tMB52u7Qa_qMX98mw58OyXh-YxvgFog6)
 

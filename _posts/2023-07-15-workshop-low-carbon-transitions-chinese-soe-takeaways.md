@@ -4,7 +4,8 @@ title: "Workshop on Low-Carbon Transitions in Chinese State-Owned Enterprises: S
 subtitle: "UC San Diego 21st Century China Center, Power Transformation Lab"
 tags: [papers, political_economy, working_and_reports]
 image: /img/wind-coal.jpg
-
+paper_link_text: "Link to Publication"
+paper_link_url: "https://china.ucsd.edu/_files/2023-report_davidson_low-carbon-transition-soe-workshop-takeaways.pdf"
 ---
 
 These takeaways represent significant points made during the discussion at the ”Workshop on Low-Carbon Transitions in Chinese SOEs” held at UC San Diego on February 23-24, 2023. They are not consensus observations.

@@ -3,7 +3,8 @@ layout: paper
 title: 'Toward a Political Economy Framework for Wind Integration: Does China Break the Mould?'
 subtitle: Davidson, M. R., Kahrl, F., and Karplus, V. J. UNU-WIDER.
 tags: [papers, political_economy, working_and_reports]
-
+paper_link_text: "Download Full Paper"
+paper_link_url: "https://www.wider.unu.edu/publication/towards-political-economy-framework-wind-power"
 ---
 
 **Abstract**

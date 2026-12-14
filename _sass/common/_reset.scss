@@ -132,6 +132,11 @@ a {
   @include link-colors($main-color-3);
 }
 
+// links inside running text and lists: medium weight, so paragraphs don't look heavy
+p a, li a {
+  font-weight: 500;
+}
+
 pre, code {
   font-family: map-get($base, font-family-code);
 }
@@ -175,7 +180,7 @@ input {
 
 // line neight adjustment
 p {
-  line-height: 2rem;
+  line-height: 1.5;
 }
 
 @include media-breakpoint-down(lg) {

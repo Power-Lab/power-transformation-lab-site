@@ -1,5 +1,5 @@
 renewable_energy_planning:
-  title: "Renewable Energy Planning"
+  title: "Renewable energy planning"
   entries:
     - name: "RESPO model"
       description: "A spatially granular capacity planning and operations optimization model that explores the coupled land and grid implications of renewable energy development in China. It is co-developed with Tsinghua University."
@@ -27,7 +27,7 @@ renewable_energy_planning:
           post: "2025-10-17-carbon-neutrality-pathways-china"
           icon: "far fa-file-alt"
 
-    - name: "Grid And Renewable Utilization and Deployment Analysis Model"
+    - name: "GARUDA (Grid And Renewable Utilization and Deployment Analysis) model"
       description: "Optimizes capacity planning and operations in major Indonesian island grids. It also optimizes emissions reductions in captive power facilities, considering plant-level options such as captive renewable energy and grid upgrades."
       links:
         - label: "GitHub"
@@ -64,7 +64,7 @@ renewable_energy_planning:
           icon: "fab fa-github"
 
 clean_energy_trade:
-  title: "Clean Energy Trade"
+  title: "Clean energy trade"
   entries:
     - name: "Solar Learning Model"
       description: "A two-factor learning model of solar technology costs, modified to incorporate geopolitical fragmentation in globalized supply chains. It is co-developed with John P. Helveston and Gang He."
@@ -77,7 +77,7 @@ clean_energy_trade:
           icon: "far fa-file-alt"
 
 power_markets:
-  title: "Power Markets"
+  title: "Power markets"
   entries:
     - name: "Electricity Market Tracker (EMT) 中国新型电力市场研究库"
       description: "A bilingual open data and model platform that supports in-depth research on China's electricity market and policies, in collaboration with the Regulatory Assistance Project and university partners. It uses regional unit commitment and economic dispatch (UCED) models to track and analyze the power sector reforms."
@@ -87,7 +87,7 @@ power_markets:
           icon: "fas fa-globe"
 
 general_resources:
-  title: "General Resources"
+  title: "General resources"
   entries:
     - name: "Power Systems Optimization Course"
       description: "Course materials introducing the theory and mathematics of constrained optimization in power systems. They develop canonical problems including economic dispatch, unit commitment, optimal network power flow, and capacity planning, and are co-developed with Jesse Jenkins of Princeton University."

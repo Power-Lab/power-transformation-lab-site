@@ -6,7 +6,7 @@ tags: [post]
 image: /img/transmission_tower.jpg
 ---
 
-**This post is archived. Please check the [Opportunities Page](/opportunities.html) for current postings.**
+**This post is archived. Please check the [Opportunities Page](/opportunities) for current postings.**
 
 _Page updated Feb 1, 2024 with new application link._
 

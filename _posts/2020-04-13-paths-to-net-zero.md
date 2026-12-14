@@ -3,7 +3,8 @@ layout: paper
 title: "The Paths to Net Zero: How Technology Can Save the Planet"
 subtitle: "Azevedo, I., Davidson, M. R., Jenkins, J. D., Karplus, V. J., and Victor, D. G. <i>Foreign Affairs</i>."
 tags: [papers, renewable_energy_planning, refereed_and_other]
-
+paper_link_text: "Read the full article"
+paper_link_url: "https://www.foreignaffairs.com/articles/2020-04-13/paths-net-zero"
 ---
 
 
