@@ -132,8 +132,8 @@
     }
   }
 
-  @include media-breakpoint-down(md) {
-    // phones: one column, figure above the description, posts last
+  @include media-breakpoint-down(lg) {
+    // phones and tablets: one column, figure above the description, posts last
     .research-theme {
       grid-template-columns: 1fr;
       grid-template-rows: auto;
@@ -142,6 +142,7 @@
         grid-column: 1;
         grid-row: 2;
         margin-bottom: 16px;
+        max-width: 640px;
       }
 
       > p {
@@ -152,6 +153,9 @@
         grid-row: 4;
       }
     }
+  }
+
+  @include media-breakpoint-down(md) {
     #lab-focus {
       h2 {
         font-size: 1.7rem;
