@@ -3,7 +3,7 @@ layout: paper
 title: "Shandong’s 2030 Resource Adequacy Outlook: A Prefecture-Level Analysis Under the Low-Carbon Transition"
 subtitle: "Davidson, M., Wei, M., Dupuy, M., Gao, C., & Jiang, Y. <i>Electricity Market Tracker Technical Report</i>."
 tags: [papers, renewable_energy_planning, working_and_reports, featured, home]
-image: /img/shandong_2030_report_grid_map.png
+image: /img/shandong_2030_grid_map_en.png
 paper_link_text: "Report"
 paper_link_url: "https://emtracker.org/research/shandongs-2030-resource-adequacy-outlook-a-prefecture-level-analysis-under-the-low-carbon-transition/"
 ---
