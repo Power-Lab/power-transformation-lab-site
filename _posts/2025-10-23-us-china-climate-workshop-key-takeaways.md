@@ -2,7 +2,7 @@
 layout: paper
 title: "Key Takeaways from San Diego Workshop on Climate and U.S.-China Relations"
 subtitle: "UCSD 21st Century China Center, Power Transformation Lab, Fudan-UC Center on Contemporary China"
-tags: [papers, political_economy, working_and_reports, featured, home]
+tags: [papers, political_economy, working_and_reports, home]
 image: /img/solar_sm.jpg
 paper_link_text: "Takeaways"
 paper_link_url: "https://china.ucsd.edu/_files/policy/2025-05_21China_Workshop-Takeaway.pdf"

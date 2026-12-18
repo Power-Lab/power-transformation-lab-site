@@ -48,6 +48,8 @@
     h1,h2 {
       color: $text-color-1;
       font-family: "Josefin Sans", sans-serif;
+      // keeps the white title readable over bright parts of the photo
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
     }
   }
 
