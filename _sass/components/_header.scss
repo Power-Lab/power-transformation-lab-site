@@ -1,4 +1,6 @@
 .header {
+  // wider than the body font (Roboto), reads better for the all-caps menu
+  font-family: "Montserrat", sans-serif;
   position: fixed;
   z-index: 99;
   width: 100%;
