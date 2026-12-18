@@ -71,21 +71,22 @@ paths:
   archive : # "/archive.html" (default)
   rss     : # "/feed.xml" (default)
 
-  research: "/research.html"
-  publications: "/publications.html"
-  models_and_data: "/models_and_data.html"
+  research: "/research"
+  publications: "/publications"
+  models_and_data: "/models_and_data"
+  projects: "/projects"
 
-  news: "/news.html"
-  in_the_media: "/in_the_media.html"
-  lab_updates: "/lab_updates.html"
+  news: "/news"
+  in_the_media: "/in_the_media"
+  lab_updates: "/lab_updates"
 
-  about: "/about.html"
-  team: "/team.html"
-  teaching: "/teaching.html"
-  opportunities: "/opportunities.html"
-  study_at_ucsd: "/study_at_ucsd.html"
+  about: "/about"
+  team: "/team"
+  teaching: "/teaching"
+  opportunities: "/opportunities"
+  study_at_ucsd: "/study_at_ucsd"
 
-  contact: "/contact.html"
+  contact: "/contact"
 
 
 
@@ -212,7 +213,7 @@ analytics:
 ##############################
 markdown    : kramdown
 highlighter : rouge
-permalink   : date
+permalink   : /:year/:month/:day/:title
 
 exclude:
   - CHANGELOG.md

@@ -5,38 +5,39 @@ header:
 
   - titles:
       en: RESEARCH
-    url: /research.html
+    url: /research
 
     subheadings:
+      - title: Projects
+        url: /projects
       - title: Publications
-        url: /publications.html
+        url: /publications
       - title: Models and Data
-        url: /models_and_data.html
-
+        url: /models_and_data
   - titles:
       en: NEWS
-    url: /news.html
+    url: /news
 
     subheadings:
       - title: In the Media
-        url: /in_the_media.html
+        url: /in_the_media
       - title: Lab Updates
-        url: /lab_updates.html
+        url: /lab_updates
 
   - titles:
       en      : &EN       ABOUT
-    url: /about.html
+    url: /about
 
     subheadings:
     - title: Meet the Team
-      url: /team.html
+      url: /team
     - title: Teaching
-      url: /teaching.html
+      url: /teaching
     - title: Opportunities
-      url: /opportunities.html
+      url: /opportunities
     - title: Study @ UCSD
-      url: /study_at_ucsd.html
+      url: /study_at_ucsd
 
   - titles:
       en      : &EN       CONTACT
-    url: /contact.html
+    url: /contact

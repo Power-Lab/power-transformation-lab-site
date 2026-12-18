@@ -2,7 +2,7 @@
 layout: paper
 title: "Critical Mineral Bottlenecks Constrain Sub-Technology Choices in Low-Carbon Energy Deployment"
 subtitle: "Yu, D., Gu, B., Zhu, M., & Davidson, M. <i>iScience</i>."
-tags: [papers, renewable_energy_planning, journal_article, featured, home]
+tags: [papers, clean_energy_trade, journal_article, featured, home]
 image: /img/mining-quarry-unsplash.jpg
 
 ---

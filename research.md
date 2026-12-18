@@ -5,32 +5,111 @@ hero_image: img/hero_backgrounds/Research-page.jpg
 fallback_color: 536eb1
 ---
 
+
+<section class="research-theme" id="renewable_energy_planning" markdown="1">
+
 ## Renewable energy resource planning
 
-![Windmills](img/possible_hero_photos/wind_bg.jpg)
 Reaching high penetrations (>50%) of intermittent renewable energy requires careful assessment of resource quality, land use, supporting infrastructure, and power system reliability. Our work combines high-resolution weather data and geospatial layers to rank infrastructure siting decisions, and develops novel algorithmic combinations with capacity expansion planning optimizations.
 
-### Key Questions
-- Where should we prioritize and what are the localized impacts of rapid renewable energy build-out?
-- What are land use constraints of low-carbon energy and appropriate technological pathways to address them?
+<figure class="research-theme__figure" markdown="1">
+[![Reaching carbon neutrality in China: Temporal and subnational limitations of renewable energy scale-up](/img/research/inter-provincial-transmission-figure.jpg)]({% post_url 2025-10-17-carbon-neutrality-pathways-china %})
+</figure>
 
+{% assign renewable_posts = site.posts
+  | where_exp: "post", "post.tags contains 'renewable_energy_planning' and post.tags contains 'featured'"
+  | sort: "date"
+  | reverse
+  | slice: 0, 3
+%}
+
+{% include research-post-list.html
+    posts=renewable_posts
+    projects_link="/projects#renewable_energy_planning"
+    papers_link="/publications#renewable_energy_planning"
+    models_link="/models_and_data#renewable-energy-planning"
+    project_theme="renewable energy"
+%}
+
+</section>
+
+<section class="research-theme" id="clean_energy_trade" markdown="1">
+
+## Global trade and industrial policy in clean energy supply chains
+
+Clean energy manufacturing is concentrated in a few countries, China in particular. Governments are responding with industrial policies, trade barriers, and investment screening, which aim to build domestic industry, reduce supply risks and ensure durability of policies, but can raise costs and slow deployment. Our work combines trade and investment data, supply chain and cost models, and policy analysis to measure how these policies affect both the political economy and the cost and pace of the clean energy transition.
+
+<figure class="research-theme__figure" markdown="1">
+[![Critical Mineral Bottlenecks Constrain Sub-Technology Choices in Low-Carbon Energy Deployment](img/research/critical-mineral-demand-figure.jpg)](https://pwrlab.org/2025/09/19/critical-mineral-bottlenecks-sub-technology)
+</figure>
+
+{% assign clean_energy_posts = site.posts
+  | where_exp: "post", "post.tags contains 'clean_energy_trade' and post.tags contains 'featured'"
+  | sort: "date"
+  | reverse
+  | slice: 0, 3
+%}
+
+{% include research-post-list.html
+    posts=clean_energy_posts
+    projects_link="/projects#clean_energy_trade"
+    papers_link="/publications#clean_energy_trade"
+    models_link="/models_and_data#clean-energy-trade"
+    project_theme="supply chain"
+%}
+</section>
+
+<section class="research-theme" id="power_markets" markdown="1">
 
 ## Affordable and reliable low-carbon power market models
 
-![Windmills](img/possible_hero_photos/DSC_8677.JPG)
 Grid integration of renewable energy depends on the structure of operations and markets, which vary in terms of effectiveness in managing variability and uncertainty. Our work examines real-world dispatch and scheduling institutions in both advanced and emerging power markets in order to develop affordable and reliable solutions to low-carbon energy development.
 
-### Key Questions
-- What are the efficiencies and emissions of non-standard power market designs?
-- How much, where, and for what compensation is firm capacity needed to operate the system reliably?
+<figure class="research-theme__figure" markdown="1">
 
+[![China’s power market reform for a high-renewable future: Key drivers, market design, and prospects](img/research/china-power-market-figure.jpg)](https://pwrlab.org/2026/09/23/china-power-market-reform-high-renewable-future)
+</figure>
 
-## Political economy of industrial policy and low-carbon transitions in firms
+{% assign power_markets_posts = site.posts
+  | where_exp: "post", "post.tags contains 'power_markets' and post.tags contains 'featured'"
+  | sort: "date"
+  | reverse
+  | slice: 0, 3
+%}
 
-![Cargo ships](img/possible_hero_photos/DSC_8047.JPG)
-Climate goals are increasingly being furthered by a range of policy tools, including industrial policy designed to stimulate localization of manufacturing. These policies must balance key trade-offs in maintaining political support while taking advantage of globalization-induced economies of scale. At the center of these efforts is the role of the firm and its decisions to embrace (or not) a low-carbon transition. With state-owned enterprises dominant in many countries’ energy sectors, typical models of firm behavior may be insufficient.
+{% include research-post-list.html
+    posts=power_markets_posts
+    projects_link="/projects#power_markets"
+    papers_link="/publications#power_markets"
+    models_link="/models_and_data#power-markets"
+    project_theme="power market"
+%}
 
-### Key Questions
-- What are the most effective policies for achieving both climate and domestic industrial development goals?
-- What incentives are necessary to encourage firm low-carbon transitions and how should they be designed in contexts with high levels of state ownership?
+</section>
 
+<section class="research-theme" id="political_economy" markdown="1">
+
+## Political economy of the low-carbon transition
+
+Sustainable transitions are shaped by political economy features, such as institutions and interest groups, and increasingly geopolitical realities. Our research develops empirical, qualitative and model-based studies to explore the impact of these features on energy system outcomes. Policy-focused engagement seeks to understand the role of state-owned enterprises in the transition and facets of the complex U.S.-China relationship.
+
+<figure class="research-theme__figure" markdown="1">
+
+[![Simulating institutional heterogeneity in sustainability science](img/research/sustainability-transition-figure.jpg)](https://pwrlab.org/2024/02/15/simulating-institutions-sustainability-modeling)
+</figure>
+
+{% assign political_economy_posts = site.posts
+  | where_exp: "post", "post.tags contains 'political_economy' and post.tags contains 'featured'"
+  | sort: "date"
+  | reverse
+  | slice: 0, 3
+%}
+
+{% include research-post-list.html
+    posts=political_economy_posts
+    projects_link="/projects#political_economy"
+    papers_link="/publications#political_economy"
+    project_theme="political economy"
+%}
+
+</section>

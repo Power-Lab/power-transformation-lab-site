@@ -2,8 +2,9 @@
 layout: paper
 title: 'Politics of Power in China: Institutional Bottlenecks to Reducing Wind Curtailment Through Improved Transmission'
 subtitle: Davidson, M. R. International Association for Energy Economics (IAEE) Energy Forum.
-tags: [papers, political_economy, renewable_energy_planning, journal_article]
-
+tags: [papers, political_economy, journal_article]
+paper_link_text: "Download Full Paper"
+paper_link_url: "https://www.iaee.org/en/publications/newsletterdl.aspx?id=216"
 ---
 
 Grid-connected wind capacity has increased thirty-fold in China in the six years since the Renewable Energy Law was passed. At the end of 2012, China led the world in cumulative wind installations with 63 gigawatts (GW), while approved projects planned or under construction exceeded 44 GW (He, 2013). Despite the lead in capacity, however, China generated 30% less electricity from wind than the United States, which was a close second in terms of total installations.

@@ -3,9 +3,10 @@ layout: paper
 title: "U.S.-China Clean Energy Race: Accelerating Innovation, Manufacturing and Adoption"
 subtitle: "Davidson. <i>Penn Project on the Future of U.S.-China Relations</i>.
 "
-tags: [papers, political_economy, working_and_reports, featured, home]
+tags: [papers, clean_energy_trade, working_and_reports, featured, home]
 image: /img/solar_sm.jpg
-
+paper_link_text: "Full paper available"
+paper_link_url: "https://web.sas.upenn.edu/future-of-us-china-relations/climate-and-environment/"
 ---
 
 

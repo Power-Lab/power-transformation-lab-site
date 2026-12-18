@@ -2,9 +2,10 @@
 layout: paper
 title: "Securing US-China Engagements on Clean Energy Technology"
 subtitle: "Davidson, M. & DiLorenzo, A. <i>Third Way</i>"
-tags: [papers, political_economy, working_and_reports, featured, home]
+tags: [papers, clean_energy_trade, working_and_reports, featured, home]
 image: /img/solar_sm.jpg
-
+paper_link_text: "Full paper"
+paper_link_url: "https://thirdway.imgix.net/downloads/securing-us-china-engagements-on-clean-energy-technology/securing-us-clean-energy-managing-risks-in-partnerships-with-china.pdf"
 ---
 
 Chinese technology firms—bolstered by decades of state-backed industrial policy—have become dominant global players in key clean tech sectors. Concurrently, the United States is at a pivotal moment in clean energy investment and policy, with significant public funding and regulatory efforts aimed at reshoring supply chains and advancing domestic technological leadership.

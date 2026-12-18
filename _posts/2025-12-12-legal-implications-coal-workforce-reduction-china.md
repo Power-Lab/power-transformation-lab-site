@@ -4,7 +4,8 @@ title: "Legal Implications of Coal Workforce Reduction Strategies in China"
 subtitle: "Zou, Q., Liu, Y., & Davidson, M. R. <i>UCLA Pacific Basin Law Journal</i>."
 tags: [home, featured, papers, political_economy, journal_article]
 image: /img/coal_mining_pit.jpg
-
+paper_link_text: "Published version"
+paper_link_url: "https://access.heinonline.com/HOL/LandingPage?handle=hein.journals/uclapblj41&div=15&id=&page="
 ---
 
 China’s coal sector is the largest contributor to the country’s greenhouse gas emissions and a major cause of air pollution, which claims over 1 million lives annually. Long-term climate commitments include a target to achieve carbon neutrality by 2060, which entails between a 60–90 percent reduction in coal use by mid-century. Of the many challenges associated with this transition, addressing the dislocation of coal and fossil fuel workers is perhaps the most challenging. While there are recognized efforts to achieve a “just transition” that works for fossil communities and workers, practices to date in China do not fully prioritize these groups.

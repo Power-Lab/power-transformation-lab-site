@@ -36,6 +36,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const filterTitle = box.getAttribute("href")
     box.addEventListener("click", e => {
       e.preventDefault()
+      // mark the chosen theme so the filter state is visible
+      document.querySelector(".layout__publications").classList.add("is-filtered")
+      document.querySelectorAll("a.box").forEach(b => b.classList.toggle("is-active", b === box))
       document.querySelectorAll("div.article-container").forEach(div => {
         if (div.getAttribute("data-encode-topic") == filterTitle) {
           div.style.display = "block";
@@ -55,6 +58,8 @@ document.addEventListener("DOMContentLoaded", () => {
   })
   document.querySelector("#show-all").addEventListener("click", e => {
     e.preventDefault()
+    document.querySelector(".layout__publications").classList.remove("is-filtered")
+    document.querySelectorAll("a.box").forEach(b => b.classList.remove("is-active"))
     document.querySelectorAll("div.article-container").forEach(div => {
       div.style.display = "block"
     })
@@ -62,6 +67,21 @@ document.addEventListener("DOMContentLoaded", () => {
       h2.style.display = "block"
     })
   })
+
+  const topic = window.location.hash.slice(1)
+  if (topic) {
+    const button = Array.from(document.querySelectorAll("a.box"))
+      .find(b => b.getAttribute("href") === topic)
+    if (button) {
+      button.click()
+      // coming from a theme link (e.g. the Research page): jump to the filter
+      // boxes so the filtered list is in view, like the Projects and Models links
+      // (after the page has fully loaded, or the browser's own load-time scroll undoes it)
+      window.addEventListener("load", () => setTimeout(() => {
+        button.closest(".triple-box-container").scrollIntoView({ block: "start" })
+      }, 0))
+    }
+  }
 })
 
 

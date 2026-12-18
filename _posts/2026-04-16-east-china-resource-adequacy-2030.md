@@ -4,7 +4,8 @@ title: "Resource Adequacy Assessment for the East China Grid: Policy Interventio
 subtitle: "Davidson, M., Wei, M., Dupuy, M., Gao, C., Zhang, S., Shi, Z., Tang, W., & Wu, L. <i>Electricity Market Tracker Technical Report</i>."
 tags: [papers, renewable_energy_planning, working_and_reports, featured, home]
 image: /img/ecg_2026_report_transmission_flows.png
-
+paper_link_text: "Report"
+paper_link_url: "https://emtracker.org/research/resource-adequacy-assessment-for-the-east-china-grid-policy-interventions-and-contingent-scenarios-for-2030/"
 ---
 
 Figure: Yearly interprovincial and interregional transmission for ECG, 2022.

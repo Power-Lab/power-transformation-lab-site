@@ -4,7 +4,8 @@ title: "China Trading Power: Improving Environmental and Economic Efficiency of 
 subtitle: "Liu, Shuangquan and Michael Davidson. <i>Harvard Kennedy School Belfer Center for Science and International Affairs</i>."
 tags: [papers, power_markets, working_and_reports]
 image: /img/Baihetan.jpeg
-
+paper_link_text: "Full report"
+paper_link_url: "https://www.belfercenter.org/publication/china-trading-power-improving-environmental-and-economic-efficiency-yunnans-electricity"
 ---
 
 China’s electricity sector is key to addressing many of the country’s most pressing public policy challenges, from mitigating climate change and local environmental pollution to providing affordable inputs to economic growth. Over the last three decades, numerous reforms have sought to increase efficiency in the sector, yet full-fledged electricity markets have yet to take hold. Partly as a result of this incomplete transition away from central planning, the sector now faces generation overcapacity across the country, high levels of renewable energy curtailment (i.e., waste), and an uncertain path for innovation in technologies of the future low-carbon grid.

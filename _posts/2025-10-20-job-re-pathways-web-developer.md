@@ -6,7 +6,7 @@ tags: [post]
 image: /img/hero_backgrounds/Team-small.jpg
 ---
 
-**This post is archived. Please check the [Opportunities Page](/opportunities.html) for current postings.**
+**This post is archived. Please check the [Opportunities Page](/opportunities) for current postings.**
 
 **Job Description**
 

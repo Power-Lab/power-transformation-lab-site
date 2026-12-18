@@ -6,7 +6,7 @@ tags: [post]
 image: /img/China_port.JPG
 ---
 
-**This post is archived. Please check the [Opportunities Page](/opportunities.html) for current postings.**
+**This post is archived. Please check the [Opportunities Page](/opportunities) for current postings.**
 
 The 21st Century India Center at UC San Diego invites applications for a postdoctoral scholar to conduct research on the renewable energy trade relationship between India and China. This position focuses on understanding and analyzing the drivers, patterns, and implications of trade between the two countries in clean energy technologies.
 

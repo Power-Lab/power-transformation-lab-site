@@ -1,31 +1,81 @@
 .layout__publications {
-  .article-title {
-    font-size: 1.4rem;
-    color: rgba(0,0,0,0.95)
+  // The page column sizes itself to its widest line of text. Filtering to a
+  // theme with only shorter titles made the column narrower, so the theme
+  // boxes wrapped onto two lines. Always take the full column width.
+  width: 100vw;
+  max-width: 100%;
+
+  // one entry: title line, then the citation, with a thin divider between entries
+  .article-container {
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
   }
+
+  .article-title {
+    margin: 0 0 4px;
+    font-size: 1.4rem;
+    font-weight: 500;
+    line-height: 1.4;
+
+    a {
+      color: rgba(0,0,0,0.87);
+      font-weight: 500;
+      &:hover {
+        color: $main-color-3;
+      }
+    }
+  }
+
+  .article-year {
+    font-weight: 400;
+    color: rgba(0,0,0,0.5);
+  }
+
   .citation {
-    margin-left: 32px;
+    margin: 0;
     font-size: 1rem;
-    line-height: 1.5rem;
+    line-height: 1.5;
+    color: rgba(0,0,0,0.6);
+  }
+
+  // Theme filter: once a theme is chosen, the other boxes fade out,
+  // and a "Show all publications" link appears to clear the filter.
+  .triple-box-container .box {
+    transition: opacity 0.2s, box-shadow 0.2s;
+  }
+  // extra room above the theme boxes when a theme link scrolls to them
+  .triple-box-container {
+    scroll-margin-top: 40px;
+  }
+  &.is-filtered .triple-box-container .box:not(.is-active) {
+    opacity: 0.35;
+    box-shadow: none;
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+
+  .show-all-row {
+    display: none;
+    margin-top: -8px;
+  }
+  &.is-filtered .show-all-row {
+    display: block;
   }
 
   #show-all {
-    padding: 10px 8px 6px 8px;
-    border-radius: 2px;
-    background-color: $main-color-3;
-    color: $text-color-1;
-    box-shadow: 6px 6px 10px 0px rgba(0,0,0,.3);
-    font-family: "Josefin Sans", sans-serif
+    font-size: 1rem;
+    color: $main-color-3;
+    &:hover {
+      text-decoration: underline;
+    }
   }
 
   .section-header {
     border-left: 6px solid $main-color-3;
-    padding: 8px 12px;
-    margin-top: 64px;
+    padding: 4px 12px;
+    margin-top: 56px;
+    margin-bottom: 8px;
   }
-  @include media-breakpoint-down(lg) {
-    article-title {
-      font-size: 1rem;
-    }
-  }
+
 }

@@ -2,9 +2,10 @@
 layout: paper
 title: "The Role of Trade in Addressing Climate Change: Recommendations for Policies and Practices"
 subtitle: "Bowen, R., Broz, J. L., Burney, J., Costello, C., Davidson, M. R., Li, H., & Rauch, J. E. <i>UC San Diego Center for Commerce and Diplomacy Task Force on Climate and Trade</i>."
-tags: [papers, political_economy, working_and_reports]
+tags: [papers, clean_energy_trade, working_and_reports]
 image: https://ccd.ucsd.edu/_images/misc/logo_ccd_v2.png
-
+paper_link_text: "Download Publication"
+paper_link_url: "https://ccd.ucsd.edu/_files/2021-report_role-of-trade-in-addressing-climate-change.pdf"
 ---
 
 This report provides a framework for policymakers to understand some of the interactions between climate change and trade in order to make policies that are emissions-efficient, economically efficient, and politically sustainable. The main findings of this report can be summarized as climate cooperation is impossible without trade coordination. Approaches to climate change have varied widely across and within nations and this heterogeneity has, unsurprisingly, resulted in tensions between nations. Each action addressing climate change introduces a price effect that changes economic behavior and leads to trade and competitive distortions. These inefficiencies ultimately undermine efforts to address climate change when they result in carbon leakage or restrict efficient production of climate-friendly products.
